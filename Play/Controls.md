@@ -13,14 +13,22 @@ Every key can be rebound in Settings, and the key card (H) shows the current one
 | Blade: draw it and cut; with the blade out, hold to guard | Right click |
 | Weapon by number: gun, blade, rifle, grenades · switch to the last one held | 1 2 3 4 · Tab |
 | Throw a grenade and keep your weapon · throw the blade | G · T |
-| Use: your weapons back at your crate · take the machine gun in reach, or leave it | F |
+| Reload: your fullest magazine goes in · press it again at once: the old one is dropped, which is faster · hold: move rounds into your fullest | R |
+| Use: your weapons and rounds back at your crate · take the machine gun in reach, or leave it | F |
 | The next weapon, the one before | Mouse wheel |
 | Blade style: fast, medium, strong (only with the real swing on) | N |
 | Hands: weapon on its clip, both hands free | Y |
-| Turn upright, still looking at the same spot · hold and move the mouse to roll (on unless "Turn upright" is off in Settings) | R (tap) · R (hold), or [ ] |
+| Turn upright, still looking at the same spot · hold and move the mouse to roll (on unless "Turn upright" is off in Settings) | ; (tap) · ; (hold), or [ ] |
 | Pick a squad (0: all of them) · order it: follow, hold, gate, spread, lock | 5 to 9, 0 · Z X V B L |
 | Frozen: jump into a squadmate | Space |
 | Key card · pause · sound · tactical map | H · Esc · M · ` (shown as ~) |
+| How far the map reaches: near, middle, the whole room | J |
+
+**The map** turns with you: what is ahead is up, and you are the white arrow. A dot is level with you, a triangle pointing up is over you, one pointing down is under you. What is off the map stands on its rim. Settings, Screen, Map: Fixed puts the far gate at the top instead, whichever way you look.
+
+**The rounds** are at the bottom right: what is in the weapon, large, and each spare magazine drawn as full as it is. Amber is nearly empty.
+
+**The screen is yours.** Settings, Screen, Layout has three ready ones: Standard, Cockpit (the map and the suit low on the left) and Bare. Arrange opens the screen itself: drag a panel, size it by its corner or the wheel, H hides it. The orders panel folds to one line and opens while you use it; Settings, Screen, Orders keeps it open. On a phone the panels stay where they are made for thumbs.
 
 A key map saved before these keys keeps what you chose; a map key still on Tab moves to its new key, and a grenade still on V swaps with Rush the gate on G.
 

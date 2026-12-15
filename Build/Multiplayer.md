@@ -144,6 +144,13 @@ A page from before would send none of the new fields and wait for a pick that no
 - **On the wire.** The command's `take` is gone. `use` beside his own crate gives a suit back what he was issued, and the event `rearm` says so as before. A blade in a suit (`in`) is kept in the frame the suit is drawn in, its tumble with it, so both ends seat it with `seatBlade`. `snap.was`, sent while any suit is disarmed or lives off what he picked up, is what each of those was issued, as its place in `ARMS_WIRE`, so the page knows what his crate owes him. The event `bump` has `blade: true` when a hilt standing out of a body met something.
 - **The rule.** The crate gives no choice of arms: only what is missing of the loadout he was issued (`missing`), and weapons he picked up besides stay his. A suit whose arms have thawed takes any loose weapon, a thrown blade too.
 
+## Magazines (protocols 27 and 28)
+
+- **On the wire, 27.** A battle's `ammo` (the spares a suit is issued; absent: endless), the command's `reload`, and `snap.am`, a row a suit: the gun's magazines `[in it, each spare]` or 0, the M24's, the seconds of a change left, 1 while rounds are moved by hand; 0 for a suit with none.
+- **On the wire, 28.** A change has stages. `snap.am` has a fifth number, bits: 1 the old magazine is dropped, not kept; 2 the gun has no magazine in it; 4 the M24 has none. `snap.mags`, while any floats free: `[id, 0 the gun's or 1 the M24's, x, y, z, vx, vy, vz, rounds]`. The events `magout` (`id, weapon, n, drop, l`: it has left the weapon; `l` the magazine it became in the room, 0 an empty one let go, -1 kept) and `magin` (`id, weapon, n`); `loaded` now comes when the weapon fires again; `pickup` with `mag` and `n` is a magazine taken out of the air.
+- **The mirror** runs a change on between snapshots and drifts each loose magazine, both in `advanceMirror`.
+- **The rule.** `AMMO` in `constants.js` has the seconds: out, in and ready, for a magazine kept and for one dropped. A change broken off after the old one is out leaves the weapon with none, and the next change starts from there.
+
 ## Known limits (tracked as issues)
 
 - No full client-side prediction and reconciliation for your own body yet: only the push and the drawing of your own ropes are predicted. Fine on a LAN or a VPN, noticeable at 150 ms+.
