@@ -1,0 +1,76 @@
+# How to play
+
+## What it feels like
+
+| | |
+|---|---|
+| ![A machine-gun burst launches a suit and sends it spinning](https://raw.githubusercontent.com/wiki/omershachar/hold-that/media/kick.gif) | ![A frozen body caught and held as a shield](https://raw.githubusercontent.com/wiki/omershachar/hold-that/media/shield.gif) |
+| **Every hit kicks.** A shot pushes the body it lands on; a machine-gun burst launches it and sends it spinning | **Bodies are shields.** Catch a frozen suit at any speed and it stays in your hand until you let go or your arms freeze |
+| ![A disarmed soldier takes a floating gun out of the air](https://raw.githubusercontent.com/wiki/omershachar/hold-that/media/loot.gif) | ![A rope pulls a soldier across the room](https://raw.githubusercontent.com/wiki/omershachar/hold-that/media/ropes.gif) |
+| **Weapons are things.** Freeze a suit's arms and its weapons float free; take them out of the air, or off a frozen body you hold | **Ropes.** One a hand, reeling you in; it holds until you let go, and a fast let-go whips your next cut |
+| ![The Steel Cube: painted steel, work lights and stencils](https://raw.githubusercontent.com/wiki/omershachar/hold-that/media/steel.gif) | ![One against one with blades](https://raw.githubusercontent.com/wiki/omershachar/hold-that/media/duel.gif) |
+| **The Steel Cube.** A steel facility: painted panels, work lights, stencils and hazard stripes, and soldiers in kit and team camo | **The duel.** One against one, first to five: raise the blade in time and a shot goes back |
+
+| | |
+|---|---|
+| **No gravity, real mass** | Every push, grab, cut, shot and collision trades momentum. Speed is earned kick by kick |
+| **Hands that work** | Grip the steel, swing round a star, hold a frozen body as a shield, loot it |
+| **Rope, blade, guard** | Reel in on a rope, whip out of it into a cut, raise the blade in time and a shot goes back |
+| **Forty against forty** | Or one against one. Bots fill every empty seat, online or off |
+| **Nothing to install** | It runs in a browser, on a phone, as a desktop app, and offline after one visit |
+
+## The rooms
+
+| Room | What it is |
+|---|---|
+| **The Sphere** | A glass ball in a geodesic lattice, hung with neon octahedra, with round gates in lit hubs |
+| **The Deep** | Nearly twice its size, walled and thick with cover |
+| **The Steel Cube** | A steel facility 120 m a side: painted panels, work lights, stencils, hazard stripes and cargo crates |
+| **The Hull** | The top of a ship out in the dark, with a machine gun on the bridge |
+
+## The battles
+
+Play on the title starts the last battle you set up, the Hull for a new player; the first time, a one-minute first flight comes before it. Modes is the one screen where a battle is set up: a card for each mode and each room, then the two sides, the arms, the bots and the ropes, and for a duel or a team fight Bodies stay and Grenades. Duel, Team Deathmatch, Capture the Flag and Dead Orbit also work in multiplayer, with a free choice of side.
+
+| Mode | What it is |
+|---|---|
+| **The Hull** | A team fight on the ship, with mixed arms and a machine gun to take |
+| **Duel** | One against one, first to five |
+| **Team Deathmatch** | Four against four, first to thirty |
+| **Capture the Flag** | Four against four. Flags drift when dropped and can be thrown to a teammate |
+| **Dead Orbit** | Survive ten waves of the Drift crawling out of the wall vents, or join the Drift and hunt the survivors |
+| **Armies** | Forty against forty: freeze them all or take their gate |
+
+In a team fight and on the Hull each side is drawn as figures, and you set its size from 1 to 16.
+
+| Arms | What everyone carries |
+|---|---|
+| Gun and blade | The default |
+| Guns only · Blades only | One of the two |
+| Sniper | A bolt-action rifle and a blade |
+| Grenadier | Gun, blade and two freeze grenades |
+| All weapons | Gun, blade, rifle and two grenades, each on its own number key |
+| Mixed | Everyone, you too, is dealt one of the five loadouts above All weapons, a new one each time they come back |
+
+## The rules of the body
+Every soldier has working arms: they grip the steel, crawl hand over hand, swing and throw. Bodies have mass, so collisions, cuts, throws and pushes all trade momentum.
+
+| | |
+|---|---|
+| **Pushing** | One rule covers every push: you leave along your look, the legs pay for the turn first, and what they add fades as you go faster. Speed is built by chains of kicks at good angles and lost at bad ones, and the preview always shows exactly what a push will do. Kick through a landing, or off a body in flight |
+| **Grabbing** | A grab closes your hand on one point. Slowly it just stops you; faster you swing round that point; hold on too long and you slam. Swing round a star, hold a frozen body as a shield, clinch a live enemy, or lock your squad into one flying block |
+| **Trim jets** | Correct a flight in the air: a few m/s, refilled by touching anything. Settings turns them off for pure ballistics |
+| **Ropes** | Look at something and hold a rope key, one rope a hand, both if you like. The rope goes to your crosshair and reels you in, faster as it shortens. Ropes can be turned off for a battle, and the crosshair's hint and the ring where a rope would catch in Settings |
+| **The whip** | Let go of a fast rope with a blade on you and your next cut goes through anything. Everyone can see and hear it coming |
+| **The ice blade** | Each suit carries one on its back. Drawing it puts the gun away, and a cut freezes the part it lands on. A swing cuts any rope it passes, and a stray blade catches on a rope and swings with it. Anyone with no blade can pick up a thrown one or take one off a frozen body |
+| **The guard** | Held up, the blade stops shots, cuts and throws from the front. Raise it just as a shot arrives and the shot goes back where you look; just as a cut arrives, and the cutter is staggered. Two cuts that meet shove both duellists apart |
+| **A thrown blade** | It stays in the suit it bites: in the legs it keeps them frozen until that suit is out, and whoever touches the frozen body takes it |
+| **Free hands** | Put your weapon on its clip and you have both hands. They stop a throw you are facing, and keep the blade if you have none |
+| **Every hit kicks** | A shot pushes whatever it lands on along its line, a frozen suit and a raised guard too; the rifle hardest, and a machine-gun burst launches a suit and spins it |
+| **Frozen suits** | They tumble slowly with the spin they were given. A hand in reach closes on one at any speed and holds it until you let go or your arms freeze, a shield you can fly with. A frozen bot floats in the room 20 s in a team fight (Bodies stay on Modes: 20, 60 or 120 s; in a duel 3, 10 or 20 s) |
+| **Frozen arms** | They take your weapons, not the fight: everything in your hands floats free, the arms thaw 4 s later, empty, and you arm again out of the air (hold Grab), off a frozen body you hold, or at your side's crate by the gate, which gives back what you were issued (F) |
+| **Grenades for everyone** | Grenades on Modes, in a duel or a team fight, gives every suit, bots too, two grenades on top of its arms |
+| **The last freeze** | A battle ends on a replay of its last freeze. The end screen plays it again and saves it as a video file made on your device; nothing is uploaded |
+
+
+Keys and pads: [Controls](Controls).
