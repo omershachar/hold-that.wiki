@@ -33,6 +33,8 @@ In a battle of your own the watch changes the battle itself:
 - **Room**: every room as its picture from above, and the forest, the wilds, the deepwood, the sword lab and the dojo.
 - **Arms**: what everyone carries, changed at once; grenades, mines, and how many magazines.
 
+**Suits** (a little man): what both sides wear. The ready suits, your colour and theirs, the cloth, the visor, or every soldier different. As they were gives back what you made in the dressing room; once more, the game's own.
+
 **Friends** (two people; over a menu, or in a room online): every open room, its mode as the picture, its host's name and as many little men as are in it. A click joins. Open a room makes one with the mode you last chose. The ring is then the room: Start (the host's), the code for your friends (a click copies it), the two sides (a click changes yours), leave.
 
 **Talk to it**: hold the wheel and say what you want, in your own words ("take the map away", "two hold that star", "let's play capture the flag"). What you say appears as you say it, with the picture of what it will do; let go and it is done. The first time, it offers to turn this on: it fetches the words once and asks for the microphone, which then stays open while the game is in front. It is heard on your own computer and sent nowhere.
