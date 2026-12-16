@@ -35,6 +35,8 @@ In a battle of your own the watch changes the battle itself:
 
 **Talk to it**: hold the wheel and say what you want, in your own words ("take the map away", "two hold that star", "let's play capture the flag"). What you say appears as you say it, with the picture of what it will do; let go and it is done. The first time, it offers to turn this on: it fetches the words once and asks for the microphone, which then stays open while the game is in front. It is heard on your own computer and sent nowhere.
 
+**With no button**: turn on Say "watch" in the watch's Sound ring. Then say its name first: "watch, freeze everyone", "watch, more enemies", "watch, map off". Its name alone opens it. Whatever does not begin with its name is let go.
+
 **Tell us**, on the watch, starts listening at once from any screen; the next click sends it with a picture. F5 held does the same in a battle. On a phone, tap the small watch on the title and drag to turn the ring.
 
 **The map** turns with you: what is ahead is up, and you are the white arrow. A dot is level with you, a triangle pointing up is over you, one pointing down is under you. What is off the map stands on its rim. Settings, Screen, Map: Fixed puts the far gate at the top instead, whichever way you look.
