@@ -29,9 +29,11 @@ Every key can be rebound in Settings, and the key card (H) shows the current one
 In a battle of your own the watch changes the battle itself:
 
 - **Freeze everyone** (the snowflake): everybody but you stops in the air and no clock runs. You keep moving. What you do to them is saved up and goes off when you let them go (the sun). In a room with friends the host has it too: the bots stop, and everybody flying goes on.
-- **Sandbox** (the wand): how many are against you and with you. Take hold of it and turn the wheel: they appear in front of you, or go. The bots' skill, gravity, no end, mend me, empty the room.
+- **Sandbox** (the wand): how many are against you and with you. Take hold of it and turn the wheel: they appear in front of you, or go. The bots' skill, how long the frozen float about, gravity, no end, mend me, empty the room.
 - **Room**: every room as its picture from above, and the forest, the wilds, the deepwood, the sword lab and the dojo.
-- **Arms**: what everyone carries, changed at once; grenades and mines.
+- **Arms**: what everyone carries, changed at once; grenades, mines, and how many magazines.
+
+**Friends** (two people; over a menu, or in a room online): every open room, its mode as the picture, its host's name and as many little men as are in it. A click joins. Open a room makes one with the mode you last chose. The ring is then the room: Start (the host's), the code for your friends (a click copies it), the two sides (a click changes yours), leave.
 
 **Talk to it**: hold the wheel and say what you want, in your own words ("take the map away", "two hold that star", "let's play capture the flag"). What you say appears as you say it, with the picture of what it will do; let go and it is done. The first time, it offers to turn this on: it fetches the words once and asks for the microphone, which then stays open while the game is in front. It is heard on your own computer and sent nowhere.
 
