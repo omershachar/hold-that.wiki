@@ -26,6 +26,13 @@ Every key can be rebound in Settings, and the key card (H) shows the current one
 
 **The watch** holds nearly everything, as a round dial of pictures. Tap the mouse wheel: in a battle your arm comes up with the map on it, in a menu the watch stands at your pointer. The wheel turns the light round the ring, a click takes what is lit, the right button goes back, the wheel again puts it away. A level (the volume, the view) is taken hold of with a click, turned with the wheel and let go with a click. Arrange: click an app, carry it round, click to put it down; past the closed eye it is hidden. With your arm down, the map stays on your wrist.
 
+In a battle of your own the watch changes the battle itself:
+
+- **Freeze everyone** (the snowflake): everybody but you stops in the air and no clock runs. You keep moving. What you do to them is saved up and goes off when you let them go (the sun).
+- **Sandbox** (the wand): how many are against you and with you. Take hold of it and turn the wheel: they appear in front of you, or go. The bots' skill, gravity, no end, mend me, empty the room.
+- **Room**: every room as its picture from above, and the forest, the wilds, the deepwood, the sword lab and the dojo.
+- **Arms**: what everyone carries, changed at once; grenades and mines.
+
 **Talk to it**: hold the wheel and say what you want, in your own words ("take the map away", "two hold that star", "let's play capture the flag"). What you say appears as you say it, with the picture of what it will do; let go and it is done. The first time, it offers to turn this on: it fetches the words once and asks for the microphone, which then stays open while the game is in front. It is heard on your own computer and sent nowhere.
 
 **Tell us**, on the watch, starts listening at once from any screen; the next click sends it with a picture. F5 held does the same in a battle. On a phone, tap the small watch on the title and drag to turn the ring.
