@@ -57,7 +57,7 @@ Every soldier has working arms: they grip the steel, crawl hand over hand, swing
 
 | | |
 |---|---|
-| **Pushing** | One rule covers every push: you leave along your look, the legs pay for the turn first, and what they add fades as you go faster. Speed is built by chains of kicks at good angles and lost at bad ones, and the preview always shows exactly what a push will do. Kick through a landing, or off a body in flight |
+| **Pushing** | One rule covers every push: you leave along your look, the legs pay for the turn first, and what they add fades as you go faster. Speed is built by chains of kicks at good angles and lost at bad ones, and the preview always shows exactly what a push will do. Kick through a landing, or off a body in flight. Knees up (C) is a shield: no push while tucked, press C again to unfold. With frozen legs the hands still let go of any surface, slowly |
 | **Grabbing** | A grab closes your hand on one point. Slowly it just stops you; faster you swing round that point; hold on too long and you slam. Swing round a star, hold a frozen body as a shield, clinch a live enemy, or lock your squad into one flying block |
 | **Trim jets** | Correct a flight in the air: a few m/s, refilled by touching anything. Settings turns them off for pure ballistics |
 | **Ropes** | Look at something and hold a rope key, one rope a hand, both if you like. The rope goes to your crosshair and reels you in, faster as it shortens. Ropes can be turned off for a battle, and the crosshair's hint and the ring where a rope would catch in Settings |

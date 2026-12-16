@@ -8,7 +8,7 @@ Every key can be rebound in Settings, and the key card (H) shows the current one
 | Push off where you look (hold to charge); in the air, kick | Space |
 | Crawl along a surface; trim in the air | W A S D |
 | Grab: hold on, catch, swing, grip a body | Shift |
-| Tuck your knees | C |
+| Tuck your knees (no pushing while tucked) | C |
 | Rope, left hand · right hand (hold) | Q · E |
 | Blade: draw it and cut; with the blade out, hold to guard | Right click |
 | Weapon by number: gun, blade, rifle, grenades · switch to the last one held | 1 2 3 4 · Tab |

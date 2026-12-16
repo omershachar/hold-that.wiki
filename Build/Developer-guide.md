@@ -32,7 +32,7 @@
 | `mg.js` | The machine gun a map places: taking it, firing it, heat and jams, its crate, leaving it |
 | `blade.js` | Cuts, throws, thrown blades, a blade in a suit, a catch, blade on blade |
 | `modes.js` | Arena rules: respawns, flags, waves |
-| `ai.js` | A bot's brain: it fills in the same command a pilot sends |
+| `ai.js`, `mind/` | A bot's mind: it fills in the same command a pilot sends. `ai.js` is the order of a thought; `mind/` holds its parts: `sense.js` (what it knows, whom it aims at), `goals.js` and `orders.js` (where it wants to be), `commander.js`, `places.js`, `steer.js` (how it gets there), `hands.js`, `sword.js`. `createWorld({ minds: [a, b] })` gives each side a level of its own and, in a drill with no pilot, a commander each. Watch them think at `/lab.html` (`src/lab/`); measure them with `node tools/bot-report.mjs` |
 | `forestbot.js` | A bot's brain in a room with gravity: it flies on the two ropes, brakes and rolls, and fights a pass with two swords; in a hunt it perches above a giant's reach and dives on its nape (`perchOf`). Numbers in `BOT_FOREST` |
 | `grid.js` | A 16 m grid over a room's boxes, built once a world: collision, rays, sweeps, anchors and the bots ask only the cells they touch. Rooms with fewer than 32 boxes skip it. It answers exactly as the full loop does (`test/wilds.test.mjs`) |
 | `wilds.js` | The dev room `wilds`: a 1000 m generated, blocky world from the seed (terrain on a 4 m grid, forest, rivers, the walled town Hollowgate, giants), `WILDS`, `wildsLayout` |
@@ -170,7 +170,7 @@ The app updates itself with `electron-updater` from a feed: a plain HTTPS folder
 | `TUNE.swing` | Above 0, the swing in every world: development only |
 | The swing | `ARC` (the weak and strong bands, the chain window `chainFrom`, `grace` after a landed swing, recovery `chainRec`) and `STYLES` (per style `ticks, angle, weight, cd, chain, break`; rooms with gravity read `GRAV_STYLES` through `stylesOf(world)`: a draw-back, then a sweep that is fastest where it crosses the look; `MAGNET` times a swing at a giant's nape seen from behind) there too |
 | The graded strike with gravity | `STRIKE` (`limb`, `decide`, `fly`, `stagger`); `node tools/duel-probe.mjs` judges it |
-| Bots with the swing | `BOT_SWING` in `src/sim/ai.js`: how they time, aim, guard, hold a guard and chain, by level. `soldier.ai.level` (0, 1, 2) is a bot's own; null takes the world's difficulty |
+| Bots with the swing | `BOT_SWING` in `src/sim/mind/sword.js`: how they time, aim, guard, hold a guard and chain, by level. `soldier.ai.level` (0, 1, 2) is a bot's own; null takes the world's difficulty |
 | The arena modes' scores, team sizes and respawn times | `MODES` in `src/sim/battles.js`; how long a frozen bot stays out, `BOT_RESPAWN` there |
 | A shot's kick; frozen arms, the crate, loose weapons | `SHOT`, `ARMS`, `CRATE`, `LOOSE` in `constants.js` |
 | The wave curve | `src/sim/modes.js` |
