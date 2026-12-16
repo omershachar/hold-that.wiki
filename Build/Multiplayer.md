@@ -157,3 +157,9 @@ A page from before would send none of the new fields and wait for a pick that no
 - No lag compensation for the flash gun or the blade: you hit where the target is on the server, not where you saw it. A thrown blade is dead-reckoned between snapshots like a body.
 - JSON snapshots: about 6 KB each before compression. A binary, quantized codec would cut that by about 5x.
 - One process; rooms are not shared across servers.
+
+## Everyone stopped in a room (no new protocol number)
+
+The host's `still` stops every suit that is not a player's, between two ticks (`standStill`, `src/sim/stop.js`). A snapshot then has `still`, and from then on `stopT`. The mirror moves nothing of a stopped suit on between snapshots, and puts `stopT` on its time limit. The server tells the room with the events `sbx` (`op: 'still'`) and `log`. When the host leaves, everyone goes on.
+
+The number stays 32, because a game from before plays on: it sees the bots stand, and only its clock runs ahead by the time they stood. A server that knows the message says so in `room` (`can`), so a newer game does not offer it on an older server.

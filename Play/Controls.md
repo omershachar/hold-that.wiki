@@ -28,7 +28,7 @@ Every key can be rebound in Settings, and the key card (H) shows the current one
 
 In a battle of your own the watch changes the battle itself:
 
-- **Freeze everyone** (the snowflake): everybody but you stops in the air and no clock runs. You keep moving. What you do to them is saved up and goes off when you let them go (the sun).
+- **Freeze everyone** (the snowflake): everybody but you stops in the air and no clock runs. You keep moving. What you do to them is saved up and goes off when you let them go (the sun). In a room with friends the host has it too: the bots stop, and everybody flying goes on.
 - **Sandbox** (the wand): how many are against you and with you. Take hold of it and turn the wheel: they appear in front of you, or go. The bots' skill, gravity, no end, mend me, empty the room.
 - **Room**: every room as its picture from above, and the forest, the wilds, the deepwood, the sword lab and the dojo.
 - **Arms**: what everyone carries, changed at once; grenades and mines.
