@@ -27,6 +27,15 @@
 | **The Deep** | Nearly twice its size, walled and thick with cover |
 | **The Steel Cube** | A steel facility 120 m a side: painted panels, work lights, stencils, hazard stripes and cargo crates |
 | **The Hull** | The top of a ship out in the dark, with a machine gun on the bridge |
+| **Cargo Bay** | Rows of stacked containers: aisles, corners, gaps |
+| **The Reactor** | Two tubes, one inside the other, with windows that do not line up |
+| **Asteroid Field** | Big rocks and no straight line anywhere |
+| **Skyline** | Streets between towers that stand on the floor and hang from the roof |
+| **The Canyon** | A deep cut with bridges, and a tunnel through each cliff |
+| **The Hive** | Small cells with a hole in every wall |
+| **The Wheel** | A hub, a rim and spokes |
+| **The Colonnade** | Rows of pillars and one wide aisle |
+| **The Wreck** | A ship broken in two |
 
 ## The battles
 

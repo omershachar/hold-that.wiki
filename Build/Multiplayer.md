@@ -163,3 +163,7 @@ A page from before would send none of the new fields and wait for a pick that no
 The host's `still` stops every suit that is not a player's, between two ticks (`standStill`, `src/sim/stop.js`). A snapshot then has `still`, and from then on `stopT`. The mirror moves nothing of a stopped suit on between snapshots, and puts `stopT` on its time limit. The server tells the room with the events `sbx` (`op: 'still'`) and `log`. When the host leaves, everyone goes on.
 
 The number stays 32, because a game from before plays on: it sees the bots stand, and only its clock runs ahead by the time they stood. A server that knows the message says so in `room` (`can`), so a newer game does not offer it on an older server.
+
+## 33: the arenas are rooms like any other
+
+A room's `map` may name an arena (`src/sim/arenas/`). A game from before 33 has no boxes for it and would draw another room, so it is told to update instead.
