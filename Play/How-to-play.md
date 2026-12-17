@@ -78,6 +78,8 @@ Add `/lab.html` to the game's address. Bots fight bots: stop, step and go back, 
 
 **Hands.** Take any soldier with the mouse and put him somewhere else; let go while you move and he is thrown. Freeze or Thaw is the button beside Jump in. What changed is a timeline too.
 
+**Three kinds of bots.** For each side pick the Old mind, the New mind (the one in the game) or the Squad mind, whose squads cover each other's crossings, fall back together and come from two sides. The Squads list says what each squad is doing.
+
 **How real it looks.** Dots, suits that turn and aim as the soldiers do, or Fly in: the real game from where you are looking, with you as a ghost in it.
 
 ## The rules of the body
