@@ -54,16 +54,19 @@ In a team fight and on the Hull each side is drawn as figures, and you set its s
 
 ## Out of the fight: the ghost
 
-When you are frozen, press any move key: you leave your body and fly. The watch stays on your wrist.
+When you are frozen, press any move key, or push the stick on a phone or a pad: you leave your body and fly. The watch stays on your wrist.
 
-| You | Keys |
-|---|---|
-| Fly, and fast | The move keys; hold Shift |
-| Take somebody from afar, throw him | Hold the click, swing, let go. The wheel brings him nearer or farther |
-| Freeze or thaw whoever you look at | Right click |
-| Enter a body, friend or enemy | Space with somebody under the crosshair; with nobody there, your own body if it is up again, or the nearest teammate |
-| Stop time, slow it, speed it up | C; Q and E |
-| Let time run back | Q once more when it has stopped. C goes on from the second you see, E stops there. Up to 24 seconds: stop before you were hit and you are in your own body again |
+| You | Keys | Phone | Pad |
+|---|---|---|---|
+| Fly, and fast | The move keys; hold Shift | The stick; hold Fast | Left stick; hold LB |
+| Take somebody from afar, throw him | Hold the click, swing, let go. The wheel brings him nearer or farther | Hold Take, drag, let go | Hold RT, look, let go. D-pad up and down: farther, nearer |
+| Freeze or thaw whoever you look at | Right click | Freeze | LT |
+| Enter a body, friend or enemy | Space | Enter | A |
+| Leave a body you entered | O | Leave this body | Both sticks pressed |
+| Stop time, slow it, speed it up | C; Q and E | Stop time; Slower, Faster | X; D-pad left and right |
+| Let time run back, once it has stopped | Q. C goes on from the second you see, E stops there | Back. Go goes on, Stop here stops | D-pad left. X goes on, D-pad right stops |
+
+Enter with nobody under the crosshair takes you to your own body if it is up again, or to the nearest teammate. Time runs back up to 24 seconds: stop before you were hit and you are in your own body again.
 
 That is in a battle of your own. In a room with friends you only fly, and you are back in your body the moment it is.
 

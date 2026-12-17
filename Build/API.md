@@ -260,7 +260,7 @@ A snapshot is `{ tick, time, s, pilots, gates, orders, mop, blades, arena, resul
 
 | Group | Tools |
 |---|---|
-| A seat | `battle_start` (a battle of its own, where time moves only when it acts), `server_join`, `server_start`, `leave` |
+| A seat | `battle_start` (a battle of its own, where time moves only when it acts), `server_rooms` (a server's open rooms, with no seat taken), `server_join` (a room by its code, or a new one: any battle, and which room), `server_start`, `leave` |
 | Seeing | `observe`, `tactical_map`, `wait` |
 | Looking | `look`, `look_at`, `set_down` |
 | Moving | `push`, `crawl`, `hold`, `auto_catch`, `tuck`, `line`, `stow` |

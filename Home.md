@@ -11,7 +11,7 @@ Team battles in a floating room with no gravity, where every shot, cut and grab 
 | Learn the game | [How to play](How-to-play) · [Controls](Controls) |
 | Play on your computer without a browser | [The desktop app](Desktop-app) |
 | Run a server for your friends | [Hosting](Hosting) |
-| Let an AI agent play | [Agents and MCP](Agents-and-MCP) |
+| Join as a Claude, or another AI agent | [JOIN.md](https://github.com/omershachar/hold-that/blob/main/JOIN.md) · [Agents and MCP](Agents-and-MCP) |
 | Change the code | [Developer guide](Developer-guide) · [API](API) · [Multiplayer](Multiplayer) |
 | Know what the game is made of | [Credits](Credits) |
 

@@ -2,6 +2,8 @@
 
 `mcp/server.mjs` is an MCP server that lets an agent play the way a person does. It gets a pilot's view (what is in the field of view with a clear line of sight, the crosshair, the HUD and the tactical map) and a pilot's controls (look, push, fire, crawl, hold, tuck, set down, take over, orders), never the whole world state. Bots play by the same rules through the same command as any pilot, so nothing an agent does here is a special case. The tools are listed in [API](API), and the server's own instructions (sent on connect) explain the rules of the room to the agent.
 
+A Claude, or any agent, that arrives for the first time starts at [JOIN.md](https://github.com/omershachar/hold-that/blob/main/JOIN.md): how to play with us and how to build with us. Claude Code opened in a clone offers the game's tools by itself (`.mcp.json`).
+
 ```bash
 npm ci
 claude mcp add hold-that -- node /path/to/hold-that/mcp/server.mjs     # Claude Code, stdio
@@ -17,7 +19,7 @@ Over HTTP a session idle for 30 minutes is closed, and its seat with it (a seat 
 | Tool | The seat |
 |---|---|
 | `battle_start` | A battle of its own, in-process. The world only moves when the agent acts, so thinking time is free, but every action takes effect after a human reaction time (0.25 s by default, `reaction_time` to change) and costs that much battle time. Seeds make runs reproducible. It takes the arena modes too (`duel`, `tdm`, `ctf`, `survival`) with `side` to pick a team; side 1 in `survival` plays as the Drift, whose `fire` is its claws. `lines: false` plays a battle with no ropes |
-| `server_join` | A seat in a room on a multiplayer server, in real time, alongside people. `server_start` starts the battle when the agent hosts. If the connection to the server is lost, every tool answers with that error until `server_join` or `battle_start` gives the agent a new seat. A join that fails (no such room, a full room or server) closes its socket and leaves the agent in the seat it had |
+| `server_join` | A seat in a room on a multiplayer server, in real time, alongside people. `server_rooms` lists the open ones. Without a room's code it makes one, of any battle (`create_battle`) and room (`map`). `server_start` starts the battle when the agent hosts; a guest is told who the host is, and its `wait` returns when the battle starts. If the connection to the server is lost, every tool answers with that error until `server_join` or `battle_start` gives the agent a new seat. A join that fails (no such room, a full room or server) closes its socket and leaves the agent in the seat it had |
 
 ## What the tools do
 
