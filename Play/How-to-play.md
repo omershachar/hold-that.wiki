@@ -63,7 +63,7 @@ In a team fight and on the Hull each side is drawn as figures, and you set its s
 
 ## Out of the fight: the ghost
 
-When you are frozen, press O: you leave your body and fly. On a phone the button is Be a ghost; on a pad, press both sticks together. Nothing else does it, so you are never a ghost by mistake. The watch stays on your wrist.
+When you are frozen, press O: you leave your body and fly. On a phone the button is Be a ghost; on a pad, press both sticks together. Nothing else does it, so you are never a ghost by mistake. The watch, when you wear one, stays on your wrist.
 
 | You | Keys | Phone | Pad |
 |---|---|---|---|
@@ -81,7 +81,7 @@ That is in a battle of your own. In a room with friends you only fly, and you ar
 
 ## The Board
 
-**Board**, on the title: one whiteboard for everybody who plays on this server. Press a plus to write a note, drag it to Doing or Done, press it to change it or put it away. Everybody sees the same one.
+**Board**, on the title: one whiteboard for everybody who plays on this server. Press a plus to write a note, drag it to Doing or Done, press it to change it, answer under it or put it away. Everybody sees the same one. A link to the game that ends in `#board` opens it at once.
 
 ## The Bot Lab
 

@@ -24,6 +24,8 @@ Every key can be rebound in Settings, and the key card (H) shows the current one
 | Key card · pause · sound · tactical map | H · Esc · M · ` (shown as ~) |
 | How far the map reaches: near, middle, the whole room | J |
 
+**The watch is off until you turn it on**: Settings, Screen, Watch. Off, there is nothing on your arm and the wheel's press does nothing; Tell us is then on the title, on the pause, and on F5 in a battle. Everything below is the watch turned on.
+
 **The watch** holds nearly everything, as a round dial of pictures. Tap the mouse wheel: in a battle your arm comes up with the map on it, in a menu the watch stands at your pointer. The wheel turns the light round the ring, a click takes what is lit, the right button goes back, the wheel again puts it away. A level (the volume, the view) is taken hold of with a click, turned with the wheel and let go with a click. Arrange: click an app, carry it round, click to put it down; past the closed eye it is hidden. With your arm down, the map stays on your wrist.
 
 In a battle of your own the watch changes the battle itself:
