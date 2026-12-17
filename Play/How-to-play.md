@@ -63,7 +63,7 @@ In a team fight and on the Hull each side is drawn as figures, and you set its s
 
 ## Out of the fight: the ghost
 
-When you are frozen, press any move key, or push the stick on a phone or a pad: you leave your body and fly. The watch stays on your wrist.
+When you are frozen, press O: you leave your body and fly. On a phone the button is Be a ghost; on a pad, press both sticks together. Nothing else does it, so you are never a ghost by mistake. The watch stays on your wrist.
 
 | You | Keys | Phone | Pad |
 |---|---|---|---|
