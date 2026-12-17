@@ -146,6 +146,7 @@ Imported from `src/sim/index.js` and nowhere behind it. 60 Hz, seeded, determini
 | `step(w)` | Advance one tick (1/60 s) |
 | `drainEvents(w)` | Take the events since the last call |
 | `addPilot(w, side)`, `setPilotConnected(w, pilotId, on)` | A seat joins; a seat drops or comes back: to its own soldier if free, else another free one, never one another pilot flies; with none, it stays disconnected (`connected` false) |
+| `jumpIn(w, id)`, `jumpOut(w)` | A battle of your own (`own: true`): its first player into any soldier of either side mid-battle, and out again. The commanders stay. `jumpIn` answers the pilot, or null. `src/lab/timeline.js` keeps and replays what is played between the two |
 | `outcome(w, side)` | `win`, `loss`, `draw`, or null while the battle runs |
 | `stateHash(w)` | A fingerprint of the physical state, to prove two runs match |
 | `bladePose(s, len, tick?, out?)` | `{ grip, tip }` of a swinging blade, or null. `len` is the blade's length, `swordOf(world)`, required. It reads the soldier only: no `bind`, and it works on a mirror |

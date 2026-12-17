@@ -52,6 +52,26 @@ In a team fight and on the Hull each side is drawn as figures, and you set its s
 | All weapons | Gun, blade, rifle and two grenades, each on its own number key |
 | Mixed | Everyone, you too, is dealt one of the five loadouts above All weapons, a new one each time they come back |
 
+## Out of the fight: the ghost
+
+When you are frozen, press any move key: you leave your body and fly. The watch stays on your wrist.
+
+| You | Keys |
+|---|---|
+| Fly, and fast | The move keys; hold Shift |
+| Take somebody from afar, throw him | Hold the click, swing, let go. The wheel brings him nearer or farther |
+| Freeze or thaw whoever you look at | Right click |
+| Enter a body, friend or enemy | Space with somebody under the crosshair; with nobody there, your own body if it is up again, or the nearest teammate |
+| Stop time, slow it, speed it up | C; Q and E |
+
+That is in a battle of your own. In a room with friends you only fly, and you are back in your body the moment it is.
+
+## The Bot Lab
+
+Add `/lab.html` to the game's address. Bots fight bots: stop, step and go back, click a soldier to read what he is doing and why.
+
+**Jump in** (the button under the chosen soldier, or a double-click on him) opens the game at that very second, in his body. Time waits until you move or shoot. Esc, then Back to the lab: what you played is there as a **timeline** under the bots' own battle. Watch it, compare the two, or jump in again from any second of either.
+
 ## The rules of the body
 Every soldier has working arms: they grip the steel, crawl hand over hand, swing and throw. Bodies have mass, so collisions, cuts, throws and pushes all trade momentum.
 
