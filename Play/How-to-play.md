@@ -63,6 +63,7 @@ When you are frozen, press any move key: you leave your body and fly. The watch 
 | Freeze or thaw whoever you look at | Right click |
 | Enter a body, friend or enemy | Space with somebody under the crosshair; with nobody there, your own body if it is up again, or the nearest teammate |
 | Stop time, slow it, speed it up | C; Q and E |
+| Let time run back | Q once more when it has stopped. C goes on from the second you see, E stops there. Up to 24 seconds: stop before you were hit and you are in your own body again |
 
 That is in a battle of your own. In a room with friends you only fly, and you are back in your body the moment it is.
 
@@ -71,6 +72,10 @@ That is in a battle of your own. In a room with friends you only fly, and you ar
 Add `/lab.html` to the game's address. Bots fight bots: stop, step and go back, click a soldier to read what he is doing and why.
 
 **Jump in** (the button under the chosen soldier, or a double-click on him) opens the game at that very second, in his body. Time waits until you move or shoot. Esc, then Back to the lab: what you played is there as a **timeline** under the bots' own battle. Watch it, compare the two, or jump in again from any second of either.
+
+**Hands.** Take any soldier with the mouse and put him somewhere else; let go while you move and he is thrown. Freeze or Thaw is the button beside Jump in. What changed is a timeline too.
+
+**How real it looks.** Dots, suits that turn and aim as the soldiers do, or Fly in: the real game from where you are looking, with you as a ghost in it.
 
 ## The rules of the body
 Every soldier has working arms: they grip the steel, crawl hand over hand, swing and throw. Bodies have mass, so collisions, cuts, throws and pushes all trade momentum.
