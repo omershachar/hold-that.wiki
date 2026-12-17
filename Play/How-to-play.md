@@ -81,7 +81,7 @@ That is in a battle of your own. In a room with friends you only fly, and you ar
 
 ## The Bot Lab
 
-Add `/lab.html` to the game's address. Bots fight bots: stop, step and go back, click a soldier to read what he is doing and why.
+**Bot Lab**, at the bottom of the title (or add `/lab.html` to the address). Back to the game brings you home. Bots fight bots: stop, step and go back, click a soldier to read what he is doing and why.
 
 **Jump in** (the button under the chosen soldier, or a double-click on him) opens the game at that very second, in his body. Time waits until you move or shoot. Esc, then Back to the lab: what you played is there as a **timeline** under the bots' own battle. Watch it, compare the two, or jump in again from any second of either.
 
