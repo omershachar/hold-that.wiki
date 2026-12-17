@@ -79,6 +79,10 @@ Enter with nobody under the crosshair takes you to your own body if it is up aga
 
 That is in a battle of your own. In a room with friends you only fly, and you are back in your body the moment it is.
 
+## The Board
+
+**Board**, on the title: one whiteboard for everybody who plays on this server. Press a plus to write a note, drag it to Doing or Done, press it to change it or put it away. Everybody sees the same one.
+
 ## The Bot Lab
 
 **Bot Lab**, at the bottom of the title (or add `/lab.html` to the address). Back to the game brings you home. Bots fight bots: stop, step and go back, click a soldier to read what he is doing and why.
