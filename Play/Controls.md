@@ -13,6 +13,7 @@ Every key can be rebound in Settings, and the key card (H) shows the current one
 | Blade: draw it and cut; with the blade out, hold to guard | Right click |
 | Weapon by number: gun, blade, rifle, grenades · switch to the last one held | 1 2 3 4 · Tab |
 | Throw a grenade and keep your weapon · throw the blade | G · T |
+| Lay a mine on the surface you touch · set off every mine you laid, wherever you are (a battle with mines) | U · I |
 | Reload: your fullest magazine goes in · press it again at once: the old one is dropped, which is faster · hold: move rounds into your fullest | R |
 | Use: your weapons and rounds back at your crate · take the machine gun in reach, or leave it | F |
 | The next weapon, the one before | Mouse wheel |
@@ -22,6 +23,11 @@ Every key can be rebound in Settings, and the key card (H) shows the current one
 | Pick a squad (0: all of them) · order it: follow, hold, gate, spread, lock | 5 to 9, 0 · Z X V B L |
 | Frozen: jump into a squadmate | Space |
 | Key card · pause · sound · tactical map | H · Esc · M · ` (shown as ~) |
+| Ghost: out of your body once you are out of the fight, and out of any body you entered | O |
+| Speak an order: hold, say it, let go (only with Voice orders on in Settings) | K |
+| The tuning panel (a battle of your own: not online, not in the lessons) | F2 |
+| Start again on the spot (a battle of your own, never online) | Backspace |
+| Command Mode (an Armies battle played alone): open it · in the battle, hold and press A, F or E to give an order; see Hagai in [How to play](How-to-play) | Caps Lock · P |
 | How far the map reaches: near, middle, the whole room | J |
 
 **The watch is off until you turn it on**: Settings, Screen, Watch. Off, there is nothing on your arm and the wheel's press does nothing; Tell us is then on the title, on the pause, and on F5 in a battle. Everything below is the watch turned on.
@@ -31,8 +37,8 @@ Every key can be rebound in Settings, and the key card (H) shows the current one
 In a battle of your own the watch changes the battle itself:
 
 - **Freeze everyone** (the snowflake): everybody but you stops in the air and no clock runs. You keep moving. What you do to them is saved up and goes off when you let them go (the sun). In a room with friends the host has it too: the bots stop, and everybody flying goes on.
-- **Sandbox** (the wand): how many are against you and with you. Take hold of it and turn the wheel: they appear in front of you, or go. The bots' skill, how long the frozen float about, gravity, no end, mend me, empty the room.
-- **Room**: every room as its picture from above, and the forest, the wilds, the deepwood, the sword lab and the dojo.
+- **Sandbox** (the wand): its first row, Enter the sandbox, takes you to [the sandbox room](#the-sandbox). The rest change a battle of your own: how many are against you and with you (take hold of it and turn the wheel: they appear in front of you, or go), the bots' skill, how long the frozen float about, gravity, no end, mend me, empty the room.
+- **Room**: every room as its picture from above, and the forest, the wilds, the deepwood and the dojo.
 - **Arms**: what everyone carries, changed at once; grenades, mines, and how many magazines.
 
 **Suits** (a little man): what both sides wear. The ready suits, your colour and theirs, the cloth, the visor, or every soldier different. As they were gives back what you made in the dressing room; once more, the game's own.
@@ -59,3 +65,16 @@ A gamepad works everywhere, menus included. Phones get touch controls; turn the 
 
 **The real swing** is an experiment, off unless you turn on "Experimental: real swing" in Settings: the blade sweeps and takes a moment to land. In a multiplayer room the setting of whoever made the room decides for everyone, and the lobby then shows "Real swing: on". With it on, the Blade style action steps through fast, medium and strong: N on a keyboard, LT + B on a gamepad, the Style button on a phone (there while the blade is in your hand). With the blade in hand, the blade line on the battle screen shows your style.
 
+## The sandbox
+
+The title's **Sandbox** puts you alone in a small steel cube (28 m wall to wall, six handholds) with every weapon: gun, blade, M24, grenades and mines. Nothing runs out and nothing ends it: no bots, no score, no clock. Two dummies stand where they were put and stand up again a few seconds after a hit. Esc pauses. Everything on the screen is a picture; the only words are one under each setup and one under each draft switch, and the word of a key while you hold it.
+
+The keys are drawn half see-through at the bottom left (on a desk; a phone keeps its touch controls). A key lights while you hold it; the mouse is drawn with its buttons and wheel. A strip at the top has a small keyboard for each setup, and a switch for each draft (today the hologram).
+
+| Key | In the sandbox |
+|---|---|
+| F4 | The next setup: Today, Standard, Yours. The pictures that move glide to their new keys. A click on a small keyboard does the same |
+| F2 | Edit Yours: drag a picture to another key, or click it and press the key. A key already taken swaps with the one that had it; pictures with no key wait in a tray; one undo (the arrow, or Ctrl+Z). F2 again, or Esc, leaves the edit |
+| F3 | Skip the first seconds' "try this" cues (five, one at a time: fire, move, grab, use, lay a mine). Once done or skipped they stay away, kept in this browser, until F3 or the round arrow brings them back |
+
+**Today** is your saved keys. **Standard** is a proposed layout of keys only: the hand on the ` key, mines laid on X and set off on V, Use on F, Backspace free. **Yours** starts as the setup you were looking at when you first edit it, and is what you change. The setups and the draft switches apply only while you are in the room: leaving puts your own keys, and the switches you came with, back as they were.
