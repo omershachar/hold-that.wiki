@@ -69,7 +69,7 @@ A gamepad works everywhere, menus included. Phones get touch controls; turn the 
 
 The title's **Sandbox** puts you alone in a small steel cube (28 m wall to wall, six handholds) with every weapon: gun, blade, M24, grenades and mines. Nothing runs out and nothing ends it: no bots, no score, no clock. Two dummies stand where they were put and stand up again a few seconds after a hit. Esc pauses. Everything on the screen is a picture; the only words are one under each setup and one under each draft switch, and the word of a key while you hold it.
 
-The keys are drawn half see-through at the bottom left (on a desk; a phone keeps its touch controls). A key lights while you hold it; the mouse is drawn with its buttons and wheel. A strip at the top has a small keyboard for each setup, and a switch for each draft (today the hologram).
+The keys are drawn half see-through at the bottom left (on a desk; a phone keeps its touch controls). A key lights while you hold it; the mouse is drawn with its buttons and wheel. A strip at the top has a small keyboard for each setup, and nine switches, each one picture and off until you touch it (the first time you switch one on, the key it changes pulses). Under a switch the pointer is on, and for a moment after you turn it on, a short moving drawing shows what it changes; no sentences. The keys for roll, upright and the map's reach show theirs when pressed.
 
 | Key | In the sandbox |
 |---|---|
@@ -77,4 +77,18 @@ The keys are drawn half see-through at the bottom left (on a desk; a phone keeps
 | F2 | Edit Yours: drag a picture to another key, or click it and press the key. A key already taken swaps with the one that had it; pictures with no key wait in a tray; one undo (the arrow, or Ctrl+Z). F2 again, or Esc, leaves the edit |
 | F3 | Skip the first seconds' "try this" cues (five, one at a time: fire, move, grab, use, lay a mine). Once done or skipped they stay away, kept in this browser, until F3 or the round arrow brings them back |
 
-**Today** is your saved keys. **Standard** is a proposed layout of keys only: the hand on the ` key, mines laid on X and set off on V, Use on F, Backspace free. **Yours** starts as the setup you were looking at when you first edit it, and is what you change; it is kept in this browser, apart from your own keys. The setups and the draft switches apply only while you are in the room: leaving puts your own keys, and the switches you came with, back as they were.
+**Today** is your saved keys, drawn thinner than the rest: the fight keys strong, the others faint. **Standard** is a proposed layout of keys only: the hand on the ` key, mines laid on X and set off on V, Use on F, Backspace free. **Yours** starts as the setup you were looking at when you first edit it, and is what you change; it is kept in this browser, apart from your own keys. The setups and the draft switches apply only while you are in the room: leaving puts your own keys, and the switches you came with, back as they were.
+
+**The nine switches** (only in the room; leaving puts everything back):
+
+| Switch | What it does |
+|---|---|
+| Shift | Shift grabs and uses: a fresh press with the crate or a machine gun in reach is Use; holding a surface or a body, or with nothing to use, it is Grab. With it on the room takes your weapons (the weapon keys go empty and the crate is ringed); the crate hands them back when you press Shift there |
+| Hands | Free hands are weapon 0: first in the wheel's ring, on 0 and on the stow key; the trigger and the blade button take no weapon out. A chip by the mouse shows what is in your hand |
+| Ropes | In free hands the left and right mouse buttons throw the left and right rope |
+| Wheel | Pressing the wheel throws one rope where you look and holds it while pressed. The watch then needs a key: its key pulses for 7 seconds, any free key you press takes it, and if you press nothing it stays where it was put |
+| Mines | The key of Lay a mine lays one on a tap and sets them all off on a hold of 0.4 seconds (or on a tap with none left) |
+| Brace | In free flight, Shift brings your other hand to a rifle or both hands to a blade and steadies it. The same as Settings, Brace (draft), or `?brace=1` for one visit |
+| Upright | Use turns you upright when there is nothing to use |
+| Caps | Talk moves to Caps Lock |
+| Holo | The hologram draft in place of the watch |

@@ -245,7 +245,9 @@ The title's Sandbox (`enterSandbox()` in `main.js`, the watch's Sandbox app has 
 | `sbxstate.js` | What the sandbox holds (the setup in force, Yours so far under the sandbox's own storage key, its one undo, the drafts switched on; what it changes of the player's is put back on leaving). No DOM |
 | `sbxui.js`, `sbxlayout.js`, `sbxicons.js` | The keys drawn on the screen, the strip of setups and drafts, the edit and the cues; the drawn board; every picture (`PIC`, a 24 by 24 box: lines `d`, filled parts `f`) |
 | `sbxcues.js` | The first cues, `CUES`: at most five, in order; an action's key is the setup's own. No DOM |
-| `sbxdrafts.js` | The drafts table (below) |
+| `sbxdrafts.js` | The drafts table (below): nine rows, eight behaviours of the sandbox's own and the hologram |
+| `sbxbehave.js` | The rules of the client behaviours (Shift, hands, ropes, wheel, mines, the watch's key), no DOM; each turns an input into a command the rules already know |
+| `sbxhints.js` | The moving hints: a tiny animated drawing for each switch (`HINTS`) and for the keys roll, upright and the map's reach (`KEY_HINTS`); no sentence in one |
 | `sbxroom.js` | The upkeep by ops |
 | `keysetups.js` | The setups as data (`today`, `standard`, `mine`) and the apply and restore of the live key map: leaving puts the player's own keys back, and the saved ones too if something wrote over them meanwhile |
 | `test/sandbox-keys.test.mjs`, `sandbox-ui.test.mjs`, `sandbox-room.test.mjs`, `tools/e2e-sandbox.cjs` | The checks; the e2e suite is `sandbox` of `tools/e2e-affected.mjs` |
@@ -254,11 +256,14 @@ Keys in the room: F4 the next setup, F2 edit Yours, F3 the cues (see [Controls](
 
 The sword lab is gone from the watch, the scenes and the situations. The `lab` room (`DEV_MAPS.lab`, `battles.LAB`), the `range` battle and the command fields `arm` and `sword` are still in the rules, reachable from no screen, because the command's schema and several pinned tests still carry them.
 
-**Adding a draft to the sandbox.** A draft is a switch on the strip, drawn as its picture. Three small edits:
+**Adding a draft to the sandbox.** A draft is a switch on the strip, drawn as its picture. Four small edits:
 
 1. `src/client/sbxdrafts.js`: one row in `DRAFTS`: `{ id: 'holo', icon: 'holo', get: S => !!S.holo, set: (S, v) => { S.holo = v ? 1 : 0; }, binds: { mouse: 'middle' } }`. `get` and `set` read and write the page's settings (`S`); the sandbox puts every draft back on leaving, so nothing is saved by it. `binds` is optional: the input the draft takes over (`{ mouse: 'left'|'middle'|'right'|'wheel' }` or `{ key: 'KeyX' }`); its picture shows there while the draft is on and pulses for three seconds when it is turned on.
 2. `src/client/sbxicons.js`: its picture in `PIC`.
 3. `src/client/words.js`: its one word in `WORDS.sbx.drafts` (`holo: 'Holo'`).
+4. `src/client/sbxhints.js`: its hint in `HINTS` under the same id: a drawing in a 72 by 44 box that plays what the switch changes in about two seconds, looping, built from the pictures the keys wear and the drawing's own animate tags (no clock, no style sheet). It shows under the switch the pointer is on and after it is turned on; with less motion asked for, the last frame stays still.
+
+A row may also carry `own: true` (a behaviour of the sandbox alone, its switch kept by the sandbox and never in the settings), `marks` (small pictures it adds to keys) and `keys` (the keys it changes), and `binds` may name `{ action: 'grab' }`; see the comment on top of `sbxdrafts.js`.
 
 `test/sandbox-ui.test.mjs` checks every row (id, picture, one word, a `get` and `set` that round-trip). A new action that keys can carry needs its picture in `PIC` and its word in `WORDS.sbx.short`; the test says which is missing.
 

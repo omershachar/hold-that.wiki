@@ -81,7 +81,7 @@ That is in a battle of your own. In a room with friends you only fly, and you ar
 
 ## The sandbox
 
-**Sandbox**, on the title: you alone in a small steel cube with every weapon, grenades and mines that never run out, and two dummies that stand up again after a hit. No bots, no score, no clock. It is the place to try the keys, and the keys are drawn on the screen. How it works is on [Controls](Controls#the-sandbox). (The sword lab, where you could cut a giant down, is gone; the Dojo stays.)
+**Sandbox**, on the title: you alone in a small steel cube with every weapon, grenades and mines that never run out, and two dummies that stand up again after a hit. No bots, no score, no clock. It is the place to try the keys, and the keys are drawn on the screen, with nine switches on top to try other ways of holding and using things. How it works is on [Controls](Controls#the-sandbox). (The sword lab, where you could cut a giant down, is gone; the Dojo stays.)
 
 ## Drafts that are switched off
 
