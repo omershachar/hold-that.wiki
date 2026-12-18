@@ -242,12 +242,12 @@ The title's Sandbox (`enterSandbox()` in `main.js`, the watch's Sandbox app has 
 
 | File | What it holds |
 |---|---|
-| `sbxstate.js` | What the sandbox holds (the setup in force, the edit's undo, the keys and draft switches to put back on leaving). No DOM |
+| `sbxstate.js` | What the sandbox holds (the setup in force, Yours so far under the sandbox's own storage key, its one undo, the drafts switched on; what it changes of the player's is put back on leaving). No DOM |
 | `sbxui.js`, `sbxlayout.js`, `sbxicons.js` | The keys drawn on the screen, the strip of setups and drafts, the edit and the cues; the drawn board; every picture (`PIC`, a 24 by 24 box: lines `d`, filled parts `f`) |
 | `sbxcues.js` | The first cues, `CUES`: at most five, in order; an action's key is the setup's own. No DOM |
 | `sbxdrafts.js` | The drafts table (below) |
 | `sbxroom.js` | The upkeep by ops |
-| `keysetups.js` | The setups as data (`today`, `standard`, `mine`) and the apply and restore of the live key map: leaving puts the player's own keys back, and a rebind made in Settings meanwhile wins |
+| `keysetups.js` | The setups as data (`today`, `standard`, `mine`) and the apply and restore of the live key map: leaving puts the player's own keys back, and the saved ones too if something wrote over them meanwhile |
 | `test/sandbox-keys.test.mjs`, `sandbox-ui.test.mjs`, `sandbox-room.test.mjs`, `tools/e2e-sandbox.cjs` | The checks; the e2e suite is `sandbox` of `tools/e2e-affected.mjs` |
 
 Keys in the room: F4 the next setup, F2 edit Yours, F3 the cues (see [Controls](Controls#the-sandbox)). `window.__holdthat.sandbox` also gives `inside`, `setup` and `keys`.
