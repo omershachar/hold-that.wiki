@@ -31,7 +31,7 @@ To update: `git pull && mise run up`. People in a battle are dropped for the few
 | On the same Wi-Fi or LAN | `http://<this machine's address>:8790/` | Your firewall letting port 8790 in |
 | Anywhere else | The link `mise run share on` prints | Nothing on their side |
 
-They open the address in a browser, or type it on the Multiplayer screen of the desktop app. One of you makes a room and reads out its four-letter code.
+They open the address in a browser, or type it on the Multiplayer screen of the desktop app. One of you makes a room and reads out its four-letter code, or presses Copy link beside it and sends the link (`/r/CODE` on your address): it opens the game straight in that room.
 
 A page served over plain `http` cannot keep a phone's screen awake during a battle, so there the phone sleeps on its own timer; over `https` or on `localhost` it can.
 
@@ -75,7 +75,7 @@ Put them in a file named `.env` next to `compose.yaml` (git ignores it), then `m
 | `MAX_ROOMS`, `MAX_CLIENTS` | `32`, `256` | Caps for the whole server |
 | `MAX_SOLDIERS`, `MAX_SOLDIERS_PER_IP` | `640`, `240` | The soldiers, bots and people, of every room not yet over: on the whole server, and in the rooms one address opened (about eight full 40-against-40 rooms, and three for one address). A room that would not fit is refused with a sentence saying so, and the status page counts the refusals |
 | `ALLOWED_ORIGINS` | empty: any | Comma-separated page origins that may connect |
-| `STATUS_TOKEN` | made by `mise run up` | The key of the host's status page on `/status`. `mise run up` makes it once, keeps it in `.env` (mode 600) and never prints it; `mise run status` in a terminal prints the link with it. Your own must be at least 16 characters, or the page stays off. A line `STATUS_TOKEN=` with nothing after it keeps the page off |
+| `STATUS_TOKEN` | made by `mise run up` | The key of the host's status page on `/status`. `mise run up` makes it once, keeps it in `.env` (mode 600) and never prints it; `mise run status` in a terminal prints the link with it. Your own must be at least 16 characters, or the page stays off. A line `STATUS_TOKEN=` with nothing after it keeps the page off. The page shows how the server is doing: how long a room takes to step, how big its snapshots are, how often the room timer ran late, and the most soldiers it has held |
 | `INBOX`, `INBOX_DIR` | `./inbox`, on | Where players' reports land (Tell us): their words, a picture, and a name, a contact and a voice note if they gave them. Read them with `mise run inbox`. `INBOX` names another folder; `INBOX_DIR=` turns reports off. Through `mise run share` every player arrives from one address, so the five reports in ten minutes are for all of them together |
 | `BOARD_DIR` | `/app/inbox/board`, on | Where the Board on the title is kept: `board.json`, and `history.jsonl` with every change. Anybody who can open the game can write on it. Empty: no board |
 | `JOURNEY_DIR`, `JOURNEY_MAX_MB` | empty: off, `50` | Where anonymous play moments are kept (the first move, the first freeze, a match won or lost), one file a day, `journey-YYYY-MM-DD.jsonl`; past the cap the oldest days are deleted. No name, no address, no text. Players can turn it off in Settings, Screen, "Play moments" (a browser that sends Do Not Track starts with it off). Not set: nothing is kept and the page sends nothing. Read it with `node tools/journey-report.mjs <folder>`; what is and is not collected is in AGENTS.md |
