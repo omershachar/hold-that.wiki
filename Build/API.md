@@ -267,3 +267,11 @@ A snapshot is `{ tick, time, s, pilots, gates, orders, mop, blades, arena, resul
 | Moving | `push`, `crawl`, `hold`, `auto_catch`, `tuck`, `line`, `stow` |
 | Fighting | `fire`, `slash`, `guard`, `throw_blade`, `swap_weapon`, `weapon_slot` (the command's `slot`), `last_weapon` (`last`), `use` (`use`: your weapons back at your crate, the machine gun), `pick_arms` (has no effect, and says so: a mixed battle deals the arms, any other has one loadout) |
 | Commanding | `order`, `takeover` |
+
+## Added on 18 Dec 2026 (0.49.0 to 0.53.0)
+
+**Board.** Ops `lane` and `unlane` add and remove a column (`lanes` in the answer); `?a=5` is the current shape; a note's `y` runs to 100. A note and an answer may carry `voice` (a file name made by the server) and `secs`, and their text may then be empty. `POST /api/board/voice?s=<seconds>&by=<name>` takes the audio as the body and answers 201 `{ ok, voice, secs }`; it refuses with 400 (no or bad length, over 60 s), 413 (over 1 MB), 415 (not `audio/webm`, `audio/ogg` or `audio/mp4`, checked against the first bytes), 429 (30 per address per 10 minutes) and 507 (2000 files). `GET` and `HEAD` `/api/board/voice/<name>` answer 200, or 206 for a Range; `HEAD /api/board/pic/<name>` answers 200. A change that names a recording not on disk gets 404. `history.jsonl` has a `voice-upload` row per upload.
+
+**Orders.** Three more squad order kinds, `storm`, `cover` and `retreat`, beside the old ones. The sandbox op `{ op: 'ride', id }` puts a standing player into a teammate's suit; like every sandbox op it is refused in a room.
+
+**Comet** (protocol 34). Battle `comet` for a room's `create` and for the MCP `battle` and `create_battle` tools. In a Comet battle the snapshot's `arena.ball` is `[state (0 loose, 1 carried, 2 wait), carrier id or -1, x, y, z, vx, vy, vz]` and `arena.fly` is `[1 up or 0 away, x, y, z, vx, vy, vz]`. Events: `ball` `{ what: taken | dropped | thrown | scored (ring, side, by, at, points) | back }`, `ballbump` `{ speed }`, `fly` `{ what: up | caught (by, side, at, points) | gone }`. The agent's HUD has `hud.comet`.
