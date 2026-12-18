@@ -81,7 +81,7 @@ That is in a battle of your own. In a room with friends you only fly, and you ar
 
 ## The Board
 
-**Board**, on the title: one whiteboard for everybody who plays on this server. Press a plus to write a note, drag it to Doing or Done, press it to change it, answer under it or put it away. Everybody sees the same one. A link to the game that ends in `#board` opens it at once. A suggestion starts in **Drafts**. The band at the top is the version that is live; press it for the history, each version with the parts of the game it touched. A note may carry a picture or a short film of the thing itself, and names who asked for it.
+**Board**, on the title: one whiteboard for everybody who plays on this server. Press a plus to write a note, drag it to Doing or Done, press it to change it, answer under it or put it away. Everybody sees the same one. A link to the game that ends in `#board` opens it at once. A suggestion starts in **Drafts**. The band at the top is the version that is live; press it for the history, each version with the parts of the game it touched. A note may carry a picture or a short film of the thing itself, and names who asked for it. On a wide screen the Board is one endless cloth: drag an empty place to move it, the wheel or two fingers come closer, Fit all shows every note. A note with a picture or a short film is shown large. Anybody can add a column after Done with the plus at the right end, and take an empty one away.
 
 ## The Bot Lab
 
