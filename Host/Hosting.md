@@ -63,6 +63,31 @@ No money: the game, Docker, a tailnet and the quick tunnel are all free. What it
 - Cheapest on the network: a Duel, then Dead Orbit. Most expensive: the two 80-soldier battles, which cost four to seven times a Team Deathmatch.
 - The numbers leave out TCP/IP and TLS headers; add about a tenth.
 
+## What a room costs
+
+`mise run load` (or `node tools/load.mjs`) measures it, on a server of its own, with scripted players: no browser, nothing from the live game. For each combination of people per room, soldiers per room and rooms at once it starts a fresh server on a free port with temp folders, makes the rooms, takes sides, starts the battles and sends commands at the page's rate (30 a second) for 20 seconds. `--quick` is a short matrix (about a minute); `--json run.json` keeps a run with the machine described (CPU, cores, RAM, Node, OS, the game's version and protocol); `--compare a.json b.json` lays two runs side by side, so the same measurement on two machines can be read together. The default matrix takes about 12 minutes.
+
+One run, on a shared 4-core cloud machine (AMD EPYC, 8 GB, other work running beside it; the scripted players ran on the same cores, so on a quiet machine the CPU is lower), game 0.63.1. CPU is the server process as a share of one core. Network is per player, after compression, without TCP/IP headers. Memory is the server's resident set at its peak.
+
+| People | Soldiers | Rooms | CPU, % of a core | Memory peak, MB | To each player, kbit/s | Step mean, ms | Step worst, ms |
+|---:|---:|---:|---:|---:|---:|---:|---:|
+| 2 | 8 | 1 | 14 | 106 | 30 | 0.5 | 10 |
+| 8 | 40 | 1 | 36 | 123 | 110 | 1.3 | 13 |
+| 16 | 80 | 1 | 61 | 149 | 253 | 2.3 | 18 |
+| 8 | 40 | 4 | 76 | 160 | 113 | 0.8 | 7 |
+| 16 | 80 | 4 | 145 | 185 | 264 | 1.5 | 9 |
+| 8 | 40 | 8 | 123 | 177 | 122 | 0.6 | 6 |
+| 8 | 80 | 8 | 169 | 302 | 202 | 1.5 | 9 |
+
+- **What costs the CPU is soldiers, then rooms; people add little.** One room of 8 soldiers is about 14% of a core; 40 soldiers 30 to 40%; 80 soldiers 40 to 60%. Going from 2 to 8 people in the same room added 2 to 7 points.
+- **Network per player grows with soldiers, not with people:** about 30 kbit/s to a player in an 8-soldier room, 100 to 150 in a 40-soldier room, about 250 in an 80-soldier room. What a player sends is the same 19 kbit/s whatever the room.
+- **Memory is about 100 MB for the server alone**, 120 to 190 MB with up to four rooms or eight of 40 soldiers; eight 80-soldier rooms took 180 to 500 MB.
+- **A room step takes 0.5 to 2.3 ms on average**, inside the 8.3 ms that a visit of the 120 a second timer allows; the worst steps (5 to 20 ms) are what makes a visit late. Late visits: 1 to 3 of about 2,700 up to four rooms of 40 soldiers; 9 to 15 with eight rooms of 40 or four of 80; 67 to 94 of about 2,400 (3 to 4%) with eight rooms of 80.
+- **Where it gave out on this machine:** eight rooms of 80 soldiers (640, the server's default cap) used more than one core and the snapshots to each player fell from 20 to 16 a second with 8 people a room and to 11 with 16 (the server skipped snapshots to players it could not keep up with). Four 80-soldier rooms held 20 a second; plan a core and a half for it.
+- The tool raises the server's per-address budgets (every scripted player comes from one address), so it measures the machine, not the live game's limits.
+
+Run it on the machine you intend to host on, keep the JSON, and compare it with this one.
+
 ## Settings
 
 Put them in a file named `.env` next to `compose.yaml` (git ignores it), then `mise run up`. The tasks and the server read the same file.
