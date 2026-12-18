@@ -65,7 +65,7 @@ No money: the game, Docker, a tailnet and the quick tunnel are all free. What it
 
 ## What a room costs
 
-`mise run load` (or `node tools/load.mjs`) measures it, on a server of its own, with scripted players: no browser, nothing from the live game. For each combination of people per room, soldiers per room and rooms at once it starts a fresh server on a free port with temp folders, makes the rooms, takes sides, starts the battles and sends commands at the page's rate (30 a second) for 20 seconds. `--quick` is a short matrix (about a minute); `--json run.json` keeps a run with the machine described (CPU, cores, RAM, Node, OS, the game's version and protocol); `--compare a.json b.json` lays two runs side by side, so the same measurement on two machines can be read together. The default matrix takes about 12 minutes.
+`mise run load` (or `node tools/load.mjs`) measures it, on a server of its own, with scripted players: no browser, nothing from the live game. For each combination of people per room, soldiers per room and rooms at once it starts a fresh server on a free port with temp folders, makes the rooms, takes sides, starts the battles and sends commands at the page's rate (30 a second) for 20 seconds. `--quick` is a short matrix (about a minute); `--noise light|heavy` (or `board=12,add=0.5,...`) also uses the Board, Tell us, play moments, the status page and the page's own files on the same server while the battles run, each combination run quiet and then noisy, back to back; `--json run.json` keeps a run with the machine described (CPU, cores, RAM, Node, OS, the game's version and protocol); `--compare a.json b.json` lays two runs side by side, so the same measurement on two machines can be read together. The default matrix takes about 12 minutes.
 
 One run, on a shared 4-core cloud machine (AMD EPYC, 8 GB, other work running beside it; the scripted players ran on the same cores, so on a quiet machine the CPU is lower), game 0.63.1. CPU is the server process as a share of one core. Network is per player, after compression, without TCP/IP headers. Memory is the server's resident set at its peak.
 
@@ -87,6 +87,25 @@ One run, on a shared 4-core cloud machine (AMD EPYC, 8 GB, other work running be
 - The tool raises the server's per-address budgets (every scripted player comes from one address), so it measures the machine, not the live game's limits.
 
 Run it on the machine you intend to host on, keep the JSON, and compare it with this one.
+
+### What the extras cost the rooms
+
+The Board, Tell us, play moments and the page's own files are served by the same single thread that steps the rooms. One run with `--noise heavy` (about 20 requests and 3 to 6 MB a second, far above today's real use), each combination quiet then noisy, on the same kind of shared machine, game 0.63.1:
+
+- With one room, or four rooms of 8 people and 40 soldiers: no difference that could be measured. Snapshots stayed at 20 a second to every player.
+- The biggest rooms (16 people, 80 soldiers, four rooms, already using 90 to 150 % of a core) got about 10 % slower steps and more late visits with the extras on (119 to 180 of 2,267 in one run, 6 to 19 in its repeat).
+- What takes the time is the Board's pictures and films and the page's big files: nearly all the bytes (about 689 of the 716 MB moved) are read and written back through that one thread. Tell us notes and Board changes are heavy for a request but rare.
+- The machine was shared and busy, and two runs of the same pair differed by up to 10 points of CPU: only a difference that shows in both runs means anything. The cost grows with the number of rooms, not with the extras alone.
+
+If it ever matters, this is the order in which taking things off the game's thread would pay, most first:
+
+1. Pictures, films and the page's files, from a static file server or a CDN in front (the Board's `pics/` folder on one): about 96 % of the bytes and the longest waits, and no rule or protocol touched.
+2. Tell us, in a small process of its own or a mail or queue endpoint: the largest single bodies, parsed on the game's thread; rare, so a small win.
+3. The Board's changes, in a process that owns `board.json`: each change clones and writes the whole Board, which grows with its notes (150 at most).
+4. Play moments, batched and appended without blocking: a synchronous disk write per batch, growing with the number of players.
+5. The status page and Board reads: leave them, they cost almost nothing.
+
+Not measured: light noise on its own, one endpoint at a time, real pictures (the tool sends random bytes, which do not compress), a browser, and more than four rooms. The scripted players ran on the same machine and took CPU from the server in both halves of every pair.
 
 ## Settings
 
@@ -132,6 +151,10 @@ The Board folder (`BOARD_DIR`) belongs to one server at a time: it holds a `boar
 | `container` | Null when Docker is not what runs it |
 | `mise run -q stats --json` | The cost table above as numbers |
 | `node tools/host.mjs --require` | Exits 1 when the game is down |
+
+## The server image
+
+Each release also publishes the server as a container image, `ghcr.io/omershachar/hold-that-server`, tagged with the version and `latest`. It is built from the repository's Dockerfile: the game page and the room server, on port 8790, with a health check on `/healthz`, and without the MCP tools.
 
 ## Without Docker
 
