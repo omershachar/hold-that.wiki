@@ -49,7 +49,7 @@ In a battle of your own the watch changes the battle itself:
 
 **The rounds** are at the bottom right: what is in the weapon, large, and each spare magazine drawn as full as it is. Amber is nearly empty.
 
-**The screen is yours.** Settings, Screen, Layout has three ready ones: Standard, Cockpit (the map and the suit low on the left) and Bare. Arrange opens the screen itself: drag a panel, size it by its corner or the wheel, H hides it. The orders panel folds to one line and opens while you use it; Settings, Screen, Orders keeps it open. On a phone the panels stay where they are made for thumbs.
+**The screen is yours.** Settings, Screen, Layout has three ready ones: Standard, Cockpit (the map and the suit low on the left) and Bare. Arrange opens the screen itself: drag a panel, size it by its corner or the wheel, H hides it. The orders panel folds to one line and opens while you use it; Settings, Screen, Orders keeps it open. On a phone the panels stay where they are made for thumbs. **Play moments** (Settings, Screen) lets the game note a few anonymous moments of your visit, such as the first move or a match won or lost, so its makers see where new players get stuck: no name, no address, no text. Turn it off there; a browser that sends Do Not Track starts with it off. It only happens on a server whose host turned it on.
 
 A key map saved before these keys keeps what you chose; a map key still on Tab moves to its new key, and a grenade still on V swaps with Rush the gate on G.
 
