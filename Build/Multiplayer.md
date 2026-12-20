@@ -184,6 +184,10 @@ Command Mode and the Hagai page were taken out of the game. The command's `order
 
 A cut or a shot is judged on the server where the bodies are when the command arrives. A snapshot is half a round trip old when it lands and the command takes the other half, so the page draws every soldier, its own suit too, `lead` seconds further along his velocity (`advanceMirror(w, now, smooth, lead, self)`, the client passes `min(rtt, 150 ms)` and no `self`). In free flight that is nearly exact; it is wrong only round a contact or a push. Measured with `mise run lag-net` (blades in the dojo through `tools/lag-relay.mjs`): at 150 ms one way, 0 of 6 cuts landed with nobody led, 0 of 6 with only the others led, 6 of 6 with everyone led.
 
+
+## Your own press stands until the server has it (no new protocol number)
+
+A `cmd` message may carry `n`, a number the page counts up, and each snapshot to a player carries `ack`, the last of his numbers the world had stepped before it was sent. When you push, fire a rope or let go, your page moves your own suit on from where it draws you (`ownMove` in `src/net/protocol.js`), and the snapshots with an `ack` below that command, the ones sent before the server heard it, do not put you back on the old path. Corrections then close the gap over about 0.12 s, at no more than 3 m/s plus half your speed (`CORRECT`), instead of a third of the gap each frame, which at 150 ms of lag turned a rope pull into bursts of 20 to 60 m/s. Both fields are optional: a server that sends no `ack` is believed as before.
 ## Seeing the network
 
 A page in a live battle sends `netstat` every 2 s (ping, jitter, snapshot gaps, how far its picture of the others jumped, fps, commands a second; `src/client/netstat.js`) and shows the same with Shift+N. The host's status page (`STATUS_TOKEN`) has a Players table with these beside what the server measured itself (commands arriving, their worst gap, late room steps), and `mise run logs` a `net` line per player every 10 s.

@@ -233,7 +233,7 @@ To take back a seat after a dropped connection, connect to `/ws?token=<the token
 | `side` | `side` (0 or 1) | In the lobby of a two-sided battle |
 | `config` | `battle, diff` | Host only, in the lobby. A battle the room's players do not fit (a drill over the side limit, a duel with more than two) is refused |
 | `start` | | Host only |
-| `cmd` | `c` (a command, above) | While the battle is live. A seat that sends nothing for 750 ms stops moving |
+| `cmd` | `c` (a command, above), `n` (optional: the page's number for it, counting up) | While the battle is live. A seat that sends nothing for 750 ms stops moving. The snapshots to that player say `ack`, the last `n` stepped |
 | `still` | `on` (boolean) | Host only, while the battle is live: every suit but the players' stops, or goes on (`standStill`). At most one every 400 ms. Offered by a server whose `room` has `'still'` in `can` |
 | `leave` | | |
 | `ping` | `t0` | Echoed back in `pong` |
@@ -247,7 +247,7 @@ To take back a seat after a dropped connection, connect to `/ws?token=<the token
 | `rooms` | `list` of `{ code, battle, diff, state, players, watchers, host }` |
 | `room` | `code, state` (`lobby`, `live`, `over`), `config, host, watchers, can` (what this server knows besides the protocol's number: `['still']`), `players` (each `{ id, name, side, connected, pilot }`) |
 | `start` | `config` (what `createWorld` needs for the mirror), `pilot, side, snap`; `watch: true` for a watcher, `late: true` when the battle was already running |
-| `snap` | A snapshot, and `ev`: the events since the last one |
+| `snap` | A snapshot, and `ev`: the events since the last one; `ack`: the last `n` of yours the world had stepped (only once you have sent one) |
 | `end` | `result, outcome, stats` |
 | `error` | `msg`, for a person to read |
 | `gone` | `msg`: the room you were watching closed, or your seat was taken by the same player (same token) joining from another connection |
