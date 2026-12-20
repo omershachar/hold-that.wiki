@@ -28,7 +28,6 @@ Every key can be rebound in Settings, and the key card (H) shows the current one
 | Speak an order: hold, say it, let go (only with Voice orders on in Settings) | K |
 | The tuning panel (a battle of your own: not online, not in the lessons) | F2 |
 | Start again on the spot (a battle of your own, never online) | Backspace |
-| Command Mode (an Armies battle played alone): open it · in the battle, hold and press A, F or E to give an order; see Hagai in [How to play](How-to-play) | Caps Lock · P |
 | How far the map reaches: near, middle, the whole room | J |
 
 **The watch is off until you turn it on**: Settings, Screen, Watch. Off, there is nothing on your arm and the wheel's press does nothing; Tell us is then on the title, on the pause, and on F5 in a battle. Everything below is the watch turned on.

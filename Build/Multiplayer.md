@@ -176,6 +176,10 @@ A snapshot's `orders` is one row a squad of the army the snapshot goes to, and `
 
 A room may be the dojo: the lobby's Dojo makes a duel there, blades only, one a side, and `create` may name `map: 'dojo'` for a duel or a team fight (`DOJO_BATTLES`); for any other battle the server keeps the default room. A page from before would build its mirror in another room, so the protocol is 37.
 
+## 38: Command Mode is gone
+
+Command Mode and the Hagai page were taken out of the game. The command's `order` takes only `follow`, `hold`, `gate`, `spread` and `lock` again, with `which`, `kind` and `star` and nothing else (no `half`, `id`, `at` or `undo`), and a snapshot's `orders` row a squad is `[kind, star, given]`. A game from before 38 would send orders this server refuses and read a row short, so it is told to update.
+
 ## Drawn where the server will be (no new protocol number)
 
 A cut or a shot is judged on the server where the bodies are when the command arrives. A snapshot is half a round trip old when it lands and the command takes the other half, so the page draws every soldier, its own suit too, `lead` seconds further along his velocity (`advanceMirror(w, now, smooth, lead, self)`, the client passes `min(rtt, 150 ms)` and no `self`). In free flight that is nearly exact; it is wrong only round a contact or a push. Measured with `mise run lag-net` (blades in the dojo through `tools/lag-relay.mjs`): at 150 ms one way, 0 of 6 cuts landed with nobody led, 0 of 6 with only the others led, 6 of 6 with everyone led.
