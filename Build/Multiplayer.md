@@ -171,3 +171,7 @@ A room's `map` may name an arena (`src/sim/arenas/`). A game from before 33 has 
 ## 36: Command Mode tells the truth online
 
 A snapshot's `orders` is one row a squad of the army the snapshot goes to, and `null` for every other army: `[kind, star, given, fire, bits, focus, lane, halves?]`. `star` is the place in the room's stars (-1 none), `given` 1 for an order somebody gave and 0 for a squad's opening place, `fire` 0 free, 1 on aim, 2 hold fire, `bits` 1 suppressing and 2 crouched, `focus` null, an enemy's id or a spot, `lane` null or the two ends of a watched lane, and `halves` the two halves' rows while the squad is split. A mirror sets each squad's order from them, so a second player on a side, the line from a squad to its star and Ctrl+Z (which puts back the last order, not the opening one) all read what the room holds. A watcher is sent no `orders`; the start snapshot follows the same rule. A game from before 36 would read a row as a kind, so it is told to update.
+
+## The dojo online (protocol 37)
+
+A room may be the dojo: the lobby's Dojo makes a duel there, blades only, one a side, and `create` may name `map: 'dojo'` for a duel or a team fight (`DOJO_BATTLES`); for any other battle the server keeps the default room. A page from before would build its mirror in another room, so the protocol is 37.
