@@ -7,7 +7,8 @@ Hold That is under the [MIT licence](https://github.com/omershachar/hold-that/bl
 | What | Where it comes from |
 |---|---|
 | Every model, room, suit, weapon and effect | Built from code at run time (`src/client/render.js`, `sphere.js` and the files beside them). The game has no image, model or texture files |
-| The music and every sound | Synthesized with WebAudio at run time (`src/client/score.js`, `audio.js`). No recorded audio |
+| The music and every sound | Synthesized with WebAudio at run time (`src/client/score.js`, `audio.js`). No recorded audio, except the teaser's film |
+| The teaser in the menu (`public/teaser/teaser.mp4`) | Filmed in the game; its radio voices made with Piper's en_US-libritts_r-medium voice, trained on LibriTTS-R, CC BY 4.0 (`public/licenses/teaser.txt`) |
 | The arena Cargo Bay (`src/sim/arenas/cargo-bay.js`) | A list of boxes worked out from containers in [Space Base Bits](https://www.kaylousberg.com/game-assets/space-base-bits) by Kay Lousberg, CC0. None of its files are in the game. The Reactor and the Asteroid Field are the game's own |
 | The icons in `public/icons/` | Drawn from the logo in `src/client/logo.js` by `mise run icons` |
 | The pictures and the video in the wiki's `media/` | Filmed in the game itself (`mise run film`, `tools/advert/`). The video's captions are set in DejaVu Sans, whose licence lets it be used in any work |
