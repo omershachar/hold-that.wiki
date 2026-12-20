@@ -38,6 +38,7 @@ A page served over plain `http` cannot keep a phone's screen awake during a batt
 **Someone outside your network.** `mise run share on` starts a [Cloudflare quick tunnel](https://try.cloudflare.com/) beside the game and prints an `https://<four-words>.trycloudflare.com/` address. It is free and needs no account, no open port and no change to a firewall: the tunnel dials out.
 
 - Anyone who has the link can play on your machine until `mise run share off` or `mise run down`. There are no accounts; a private room is private by its code only.
+- The tunnel joins Cloudflare in some city, and players enter it in the one nearest them. When those differ every message crosses Cloudflare twice more: from Israel, a tunnel that joined in Marseille cost about 150 ms of round trip against 65 in Tel Aviv. So `share on` uses HTTP/2 (which lands near far more often than QUIC) and opens the tunnel again, up to six times, until it joins in the city where people near this machine enter, and says where it joined.
 - The address is new every time, and the tunnel is not restarted after a reboot, so a link never comes back on its own.
 - Cloudflare offers quick tunnels for testing, with no promise of uptime. For friends on a game night it is right; for a server that is always public, use a named tunnel on a domain of your own.
 - Play goes host → Cloudflare → player, so it adds a little delay next to a direct address. People who can use a tailnet or LAN address should.
