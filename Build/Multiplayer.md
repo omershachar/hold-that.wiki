@@ -180,6 +180,10 @@ A room may be the dojo: the lobby's Dojo makes a duel there, blades only, one a 
 
 Command Mode and the Hagai page were taken out of the game. The command's `order` takes only `follow`, `hold`, `gate`, `spread` and `lock` again, with `which`, `kind` and `star` and nothing else (no `half`, `id`, `at` or `undo`), and a snapshot's `orders` row a squad is `[kind, star, given]`. A game from before 38 would send orders this server refuses and read a row short, so it is told to update.
 
+## 39: the dead talk
+
+A page may send `say` with a line of text. The server takes it only from a player whose suit is out of the fight (not `isActive`) or a watcher, cuts it to 120 characters, takes one every 2 s a connection, and sends it to everyone in the room and its watchers as a `log` event with `say: true` (`server/room.mjs` `say`). The page opens a line for it with Enter while its ghost is out or while watching, and shows what comes back in the messages in its own style. A server from before drops the message.
+
 ## Drawn where the server will be (no new protocol number)
 
 A cut or a shot is judged on the server where the bodies are when the command arrives. A snapshot is half a round trip old when it lands and the command takes the other half, so the page draws every soldier, its own suit too, `lead` seconds further along his velocity (`advanceMirror(w, now, smooth, lead, self)`, the client passes `min(rtt, 150 ms)` and no `self`). In free flight that is nearly exact; it is wrong only round a contact or a push. Measured with `mise run lag-net` (blades in the dojo through `tools/lag-relay.mjs`): at 150 ms one way, 0 of 6 cuts landed with nobody led, 0 of 6 with only the others led, 6 of 6 with everyone led.

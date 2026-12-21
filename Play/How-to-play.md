@@ -65,6 +65,8 @@ In a team fight and on the Hull each side is drawn as figures, and you set its s
 
 When you are frozen, press O: you leave your body and fly. On a phone the button is Be a ghost; on a pad, press both sticks together. Nothing else does it, so you are never a ghost by mistake. When you run time back, the feed forgets the lines about what was undone, so it only says what is still true. The watch, when you wear one, stays on your wrist.
 
+**From the title.** Press O on the title (on a phone, the ghost on the strip at the bottom): the menu goes and you are a ghost in the battle playing behind it. Fly to a soldier and press Space to be him; that battle keeps no record, and Restart plays it again from the start, kept. Fly out through the room's wall for the next battle. O or Esc brings the menu back. In a room with friends, a ghost (or someone watching) can press Enter and say something: everyone there sees it in the messages.
+
 | You | Keys | Phone | Pad |
 |---|---|---|---|
 | Fly, and fast | The move keys; hold Shift | The stick; hold Fast | Left stick; hold LB |

@@ -24,7 +24,8 @@ Every key can be rebound in Settings, and the key card (H) shows the current one
 | Pick a squad (0: all of them) · order it: follow, hold, gate, spread, lock | 5 to 9, 0 · Z X V B L |
 | Frozen: jump into a squadmate | Space |
 | Key card · pause · sound · tactical map | H · Esc · M · ` (shown as ~) |
-| Ghost: out of your body once you are out of the fight, and out of any body you entered | O |
+| Ghost: out of your body once you are out of the fight, and out of any body you entered; on the title (or its menus, or the end screen), into the battle behind it. O or Esc there brings the menu back | O |
+| As a ghost in a room with friends: say a line everyone there sees | Enter |
 | Speak an order: hold, say it, let go (only with Voice orders on in Settings) | K |
 | The tuning panel (a battle of your own: not online, not in the lessons) | F2 |
 | Start again on the spot (a battle of your own, never online) | Backspace |

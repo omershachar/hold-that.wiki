@@ -131,7 +131,7 @@ The one way the world reports back. Every event is `{ type, t, ...fields }`, whe
 | Seats | `seat` | `pilot, connected, soldier` |
 | | `takeover` | `pilot, from, to` |
 | Battle | `end` | `winner, how, by, time`. `winner` is a side, or -1 for a draw (both sides frozen out in the same check is a `freeze` draw) |
-| | `log` | `text, cls, side, pilot`. A line for the HUD; `side` and `pilot` say who may see it |
+| | `log` | `text, cls, side, pilot`. A line for the HUD; `side` and `pilot` say who may see it. `say: true`: a line a ghost or a watcher said (`say` message) |
 
 **Scenes** (`src/sim/scenes.js`, from `src/sim/index.js`): a scene is `{ id, title, group, world, ops }`, a sandbox world's config and its `sbx` ops by tick. `playScene(scene, log, { tick, seed })` builds it and replays a command log (`{ t, p, c }` entries); `restartScene(scene)` is a fresh start; `undoScene(scene, log)` replays without the last `sbx` command, your own commands kept (the page logs them for two minutes of a scene; past that undo keeps the panel's changes only). A spawn op's `at` beyond a wall is put inside the room (`SBX.clear`); a `set` op's `at` is not; `recordScene` / `replayScene` keep and check `{ kind: 'hold-that-scene', v: 2, scene, world, seed, log, ticks, hashes }`: the seed, the config and the log, and nothing else.
 
@@ -237,6 +237,7 @@ To take back a seat after a dropped connection, connect to `/ws?token=<the token
 | `still` | `on` (boolean) | Host only, while the battle is live: every suit but the players' stops, or goes on (`standStill`). At most one every 400 ms. Offered by a server whose `room` has `'still'` in `can` |
 | `leave` | | |
 | `ping` | `t0` | Echoed back in `pong` |
+| `say` | `text` | Protocol 39. A line from the dead: only from a player whose suit is out of the fight, or a watcher; at most `SAY.max` (120) characters, one every `SAY.everyMs` (2 s) a connection, control characters taken out. It comes back to everyone in the room, watchers too, as a `log` event with `say: true` and `cls: 'dead'`, its text `<name> (out): <line>` or `<name> (watching): <line>`. Anything else is dropped without an answer |
 | `netstat` | `rtt, jit, gap, gapMax, corr, corrMax, fps, hz` (numbers) | Optional, no protocol bump: a page in a live battle sends it every 2 s for the host's status page. `rtt` round trip ms, `jit` mean change of `rtt` ms, `gap`/`gapMax` mean and worst ms between snapshots arriving, `corr`/`corrMax` mean and worst metres the page's picture of other soldiers jumped when a snapshot landed, `fps` page frames a second, `hz` commands sent a second. Each is clamped (to 0 and a ceiling), anything not a number left out, one kept a seat at most every 0.5 s; a server from before drops it |
 
 **Server to client**
