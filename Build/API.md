@@ -122,6 +122,7 @@ The one way the world reports back. Every event is `{ type, t, ...fields }`, whe
 | | `armed` | `side, armed` |
 | | `order` | `pilot, side, which, kind`; sent only to that side |
 | | `deny` | `pilot, why`; sent only to that pilot |
+| Signs | `sign` | `id, side, kind, to, at, star, which`: soldier `id` shows something with his body (`src/sim/signs.js`), and everyone sees it, the enemy too. `kind`: `that` (the enemy `at`), `hold` (the star `star`), `follow`, `gate`, `spread`, `lock` (a pilot's order, `which` the squad it went to, 5 every squad), `look` (to the pilot's soldier `to`: the enemy `at` is behind him), `help` (to `to`: my legs are frozen). -1 where nothing. It changes nothing in the world; the page draws the arm and a light in the sign's colour (`src/client/signfx.js`) |
 | Arena | `respawn` | `id, pilot` |
 | | `flag` | `side, what, by`; `what` is `taken`, `dropped`, `thrown`, `captured`, `returned` or `reset` |
 | | `flagbump` | `side, speed` |
