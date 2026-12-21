@@ -27,7 +27,6 @@ Every key can be rebound in Settings, and the key card (H) shows the current one
 | Ghost: out of your body once you are out of the fight, and out of any body you entered; on the title (or its menus, or the end screen), into the battle behind it. O or Esc there brings the menu back | O |
 | As a ghost in a room with friends: say a line everyone there sees | Enter |
 | Speak an order: hold, say it, let go (only with Voice orders on in Settings) | K |
-| The tuning panel (a battle of your own: not online, not in the lessons) | F2 |
 | Start again on the spot (a battle of your own, never online) | Backspace |
 | How far the map reaches: near, middle, the whole room | J |
 
@@ -38,7 +37,7 @@ Every key can be rebound in Settings, and the key card (H) shows the current one
 In a battle of your own the watch changes the battle itself:
 
 - **Freeze everyone** (the snowflake): everybody but you stops in the air and no clock runs. You keep moving. What you do to them is saved up and goes off when you let them go (the sun). In a room with friends the host has it too: the bots stop, and everybody flying goes on.
-- **Sandbox** (the wand): its first row, Enter the sandbox, takes you to [the sandbox room](#the-sandbox). The rest change a battle of your own: how many are against you and with you (take hold of it and turn the wheel: they appear in front of you, or go), the bots' skill, how long the frozen float about, gravity, no end, mend me, empty the room.
+- **Sandbox** (the wand): its first row, Enter the sandbox, opens [the sword duel in the Dojo](#the-sandbox-and-the-experiments). The rest change a battle of your own: how many are against you and with you (take hold of it and turn the wheel: they appear in front of you, or go), the bots' skill, how long the frozen float about, gravity, no end, mend me, empty the room.
 - **Room**: every room as its picture from above, and the forest, the wilds, the deepwood and the dojo.
 - **Arms**: what everyone carries, changed at once; grenades, mines, and how many magazines.
 
@@ -66,30 +65,22 @@ A gamepad works everywhere, menus included. Phones get touch controls; turn the 
 
 **The real swing** is an experiment, off unless you turn on "Experimental: real swing" in Settings: the blade sweeps and takes a moment to land. In a multiplayer room the setting of whoever made the room decides for everyone, and the lobby then shows "Real swing: on". With it on, the Blade style action steps through fast, medium and strong: N on a keyboard, LT + B on a gamepad, the Style button on a phone (there while the blade is in your hand). With the blade in hand, the blade line on the battle screen shows your style.
 
-## The sandbox
+## The sandbox and the experiments
 
-The title's **Sandbox** puts you alone in a small steel cube (28 m wall to wall, six handholds) with every weapon: gun, blade, M24, grenades and mines. Nothing runs out and nothing ends it: no bots, no score, no clock. Two dummies stand where they were put and stand up again a few seconds after a hit. Esc pauses. Everything on the screen is a picture; the only words are one under each setup and one under each draft switch, and the word of a key while you hold it.
+The title's **Sandbox** opens the sword duel in the Dojo: you against one bot, blades only.
 
-The keys are drawn half see-through at the bottom left (on a desk; a phone keeps its touch controls). A key lights while you hold it; the mouse is drawn with its buttons and wheel. A strip at the top has a small keyboard for each setup, and nine switches, each one picture and off until you touch it (the first time you switch one on, the key it changes pulses). Under a switch the pointer is on, and for a moment after you turn it on, a short moving drawing shows what it changes; no sentences. The keys for roll, upright and the map's reach show theirs when pressed.
+**Experiments** are the things not settled yet. Each is off until you turn it on in the watch's **Experiments** app, one on/off row each, kept with your settings. The key and mouse ones work in any battle of your own, never online.
 
-| Key | In the sandbox |
+| Experiment | What it does |
 |---|---|
-| F4 | The next setup: Today, Standard, Yours. The pictures that move glide to their new keys. A click on a small keyboard does the same |
-| F2 | Edit Yours: drag a picture to another key, or click it and press the key. A key already taken swaps with the one that had it; pictures with no key wait in a tray; one undo (the arrow, or Ctrl+Z). F2 again, or Esc, leaves the edit |
-| F3 | Skip the first seconds' "try this" cues (five, one at a time: fire, move, grab, use, lay a mine). Once done or skipped they stay away, kept in this browser, until F3 or the round arrow brings them back |
-
-**Today** is your saved keys, drawn thinner than the rest: the fight keys strong, the others faint. **Standard** is a proposed layout of keys only: the hand on the ` key, mines laid on X and set off on V, Use on F, Backspace free. **Yours** starts as the setup you were looking at when you first edit it, and is what you change; it is kept in this browser, apart from your own keys. The setups and the draft switches apply only while you are in the room: leaving puts your own keys, and the switches you came with, back as they were.
-
-**The nine switches** (only in the room; leaving puts everything back):
-
-| Switch | What it does |
-|---|---|
-| Shift | Shift grabs and uses: a fresh press with the crate or a machine gun in reach is Use; holding a surface or a body, or with nothing to use, it is Grab. With it on the room takes your weapons (the weapon keys go empty and the crate is ringed); the crate hands them back when you press Shift there |
-| Hands | Free hands are weapon 0: first in the wheel's ring, on 0 and on the stow key; the trigger and the blade button take no weapon out. A chip by the mouse shows what is in your hand |
+| Shift | Shift grabs and uses: a fresh press with the crate or a machine gun in reach is Use; holding a surface or a body, or with nothing to use, it is Grab |
+| Hands | Free hands are weapon 0: first in the wheel's ring, on 0 and on the stow key; the trigger and the blade button take no weapon out |
 | Ropes | In free hands the left and right mouse buttons throw the left and right rope |
-| Wheel | Pressing the wheel throws one rope where you look and holds it while pressed. The watch then needs a key: its key pulses for 7 seconds, any free key you press takes it, and if you press nothing it stays where it was put |
+| Wheel | Pressing the wheel throws one rope where you look and holds it while pressed; the watch then needs a key |
 | Mines | The key of Lay a mine lays one on a tap and sets them all off on a hold of 0.4 seconds (or on a tap with none left) |
-| Brace | In free flight, Shift brings your other hand to a rifle or both hands to a blade and steadies it. The same as Settings, Brace (draft), or `?brace=1` for one visit |
+| Brace | Playing alone, in free flight, Grab with nothing to grab brings your other hand to a rifle or both hands to a blade and steadies it |
+| Crouch | You start crouched, in every battle of your own |
 | Upright | Use turns you upright when there is nothing to use |
 | Caps | Talk moves to Caps Lock |
-| Holo | The hologram draft in place of the watch |
+| First minute | A new player lands alone in a quiet room, is shown three things, and an easy bot match starts |
+| Gravity rooms | The forest, the wilds, the deepwood and the giants' game are offered |

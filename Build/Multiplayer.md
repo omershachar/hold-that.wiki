@@ -188,6 +188,10 @@ A page may send `say` with a line of text. The server takes it only from a playe
 
 A snapshot's `ev` may carry `sign` events (`id, side, kind, to, at, star, which`, on the [API](API) page): a soldier showing something with his body, sent to everyone in the room, the enemy and watchers too, since anyone looking could see it. A mirror draws the arm and the light from the event alone; nothing in a snapshot's world changes. A game from before would drop the events and draw no signs.
 
+## 41: one sword for everyone
+
+Every room swings the Dojo's sword (`STYLES`, `BLADE.reach`). A row of `snap.arcs` ends at `style`: `[id, t0, ax, ay, az, dx, dy, dz, style]`, with no wind-up, lift or neck-aim fields. A `slash` event carries no `hand`; the `sword` event and the command field `sword` are gone. The gravity rooms' shaped swing of protocols 13 and 14 (below and above) went with it.
+
 ## Drawn where the server will be (no new protocol number)
 
 A cut or a shot is judged on the server where the bodies are when the command arrives. A snapshot is half a round trip old when it lands and the command takes the other half, so the page draws every soldier, its own suit too, `lead` seconds further along his velocity (`advanceMirror(w, now, smooth, lead, self)`, the client passes `min(rtt, 150 ms)` and no `self`). In free flight that is nearly exact; it is wrong only round a contact or a push. Measured with `mise run lag-net` (blades in the dojo through `tools/lag-relay.mjs`): at 150 ms one way, 0 of 6 cuts landed with nobody led, 0 of 6 with only the others led, 6 of 6 with everyone led.

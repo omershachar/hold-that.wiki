@@ -81,19 +81,11 @@ Enter with nobody under the crosshair takes you to your own body if it is up aga
 
 That is in a battle of your own. In a room with friends you only fly, and you are back in your body the moment it is.
 
-## The sandbox
+## The sandbox and the experiments
 
-**Sandbox**, on the title: you alone in a small steel cube with every weapon, grenades and mines that never run out, and two dummies that stand up again after a hit. No bots, no score, no clock. It is the place to try the keys, and the keys are drawn on the screen, with nine switches on top to try other ways of holding and using things. How it works is on [Controls](Controls#the-sandbox). (The sword lab, where you could cut a giant down, is gone; the Dojo stays.)
+**Sandbox**, on the title: the sword duel in the Dojo, you against one bot, blades only.
 
-## Drafts that are switched off
-
-Two things are in the game as drafts, off until you turn them on in Settings, or for one visit with a word in the address:
-
-| Draft | Settings | For one visit | What it is |
-|---|---|---|---|
-| First minute | First minute (draft) | `?first=1` | A new player lands alone in a quiet room, is shown three things (push off, glide, stop at a star), and an easy bot match starts. A player who skips goes to the match at once |
-| Hologram | Hologram (draft) | `?holo=1` | Light above your hand, a ring of pictures with a word each, drawing the watch's menu; the same wheel and the same keys open it. It is not good enough yet, so it stays off |
-| Brace | Brace (draft) | `?brace=1` | Playing alone: Grab in free flight, with nothing to grab, brings the other hand to a rifle or a blade and steadies it. Also a switch in the Sandbox |
+Things not settled yet are **experiments**, each off until you turn it on in the watch's Experiments app: other ways for the keys and the mouse, Brace, the first minute, and the rooms with gravity. The list is on [Controls](Controls#the-sandbox-and-the-experiments).
 
 ## The Board
 
