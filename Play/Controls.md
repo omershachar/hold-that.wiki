@@ -16,7 +16,7 @@ Every key can be rebound in Settings, and the key card (H) shows the current one
 | Weapon by number: gun, sword, rifle, grenades · switch to the last one held | 1 2 3 4 · Tab |
 | Throw a grenade and keep your weapon · throw the sword | G · T |
 | Lay a mine on the surface you touch · set off every mine you laid, wherever you are (a battle with mines) | U · I |
-| Reload: your fullest magazine goes in · press it again at once: the old one is dropped, which is faster · hold: move rounds into your fullest | R |
+| Reload: your fullest spare magazine goes in, so with two part-full ones a tap switches between them · press it again at once: the old one is dropped, which is faster · hold: move rounds into your fullest | R |
 | Use: your weapons and rounds back at your crate · take the machine gun in reach, or leave it | F |
 | The next weapon, the one before | Mouse wheel |
 | Hands: weapon on its clip, both hands free | Y |
