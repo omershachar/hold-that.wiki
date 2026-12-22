@@ -4,23 +4,25 @@ Every key can be rebound in Settings, and the key card (H) shows the current one
 
 | Action | Keyboard and mouse |
 |---|---|
-| Look · fire | Mouse · left click |
+| Look · fire, or cut with the sword out | Mouse · left click |
 | Push off where you look (hold to charge); in the air, kick; with a body in reach in front of you, kick him | Space |
 | Crawl along a surface; trim in the air | W A S D |
-| Grab: hold on, catch, swing, grip a body | Shift |
-| Tuck your knees (no pushing while tucked) | C |
+| Grab: hold on, catch, swing, grip a body; with the sword out, both hands on it | Shift |
+| Crouch, with something under you; in the air, curl up. Hold it, or tap to stay down (hold it where there is gravity). With no gravity there is no push until you let go | C |
 | Online: your connection (ping, snapshots, fps) | Shift+N |
 | Rope, left hand · right hand (hold) | Q · E |
-| Blade: draw it and cut; with the blade out, hold to guard | Right click |
-| Weapon by number: gun, blade, rifle, grenades · switch to the last one held | 1 2 3 4 · Tab |
-| Throw a grenade and keep your weapon · throw the blade | G · T |
+| Sword: a tap draws it and cuts; with the sword out, hold to block | Right click |
+| Stab: hold the block, hold forward, click | Right click + W + left click |
+| Weapon by number: gun, sword, rifle, grenades · switch to the last one held | 1 2 3 4 · Tab |
+| Throw a grenade and keep your weapon · throw the sword | G · T |
 | Lay a mine on the surface you touch · set off every mine you laid, wherever you are (a battle with mines) | U · I |
 | Reload: your fullest magazine goes in · press it again at once: the old one is dropped, which is faster · hold: move rounds into your fullest | R |
 | Use: your weapons and rounds back at your crate · take the machine gun in reach, or leave it | F |
 | The next weapon, the one before | Mouse wheel |
-| Blade style: fast, medium, strong (only with the real swing on) | N |
 | Hands: weapon on its clip, both hands free | Y |
-| Turn upright, still looking at the same spot · hold and move the mouse to roll (on unless "Turn upright" is off in Settings) | ; (tap) · ; (hold), or [ ] |
+| Turn upright, still looking at the same spot · hold and move the mouse to roll (on unless "Turn upright" is off in Settings) | ; (tap) · ; (hold) |
+| Replay: your last strike, or the last one on you (a battle of your own; keyboard only). Space stops it, any other key goes back to the fight | N |
+| Third person: see yourself from behind, and back (also in Settings, Display) | , |
 | Pick a squad (0: all of them) · order it: follow, hold, gate, spread, lock | 5 to 9, 0 · Z X V B L |
 | Frozen: jump into a squadmate | Space |
 | Key card · pause · sound · tactical map | H · Esc · M · ` (shown as ~) |
@@ -63,7 +65,19 @@ A gamepad works everywhere, menus included. Phones get touch controls; turn the 
 
 **On a phone, three ways to fight** (Settings, Screen, Controls; `?touch=a` or `?touch=b` tries one for a visit). **Classic** is every button on the screen, and stays until you choose. **Two thumbs** is a stick on the left and one button on the right that is what matters now: Push when you hold a star, Grab when you touch one, Fire when an enemy is in your sights; the three dots open the rest. **Gestures** has no buttons: a drag looks, a tap fires, a still hold coils a push and letting go flies, a double tap on a star ropes it, a swipe up the weapons changes weapon, and two fingers (or the dots in the corner) open the rest. Out of the body, in the lessons and while watching, the screen is Classic. In Two thumbs and Gestures the stick appears under your left thumb and follows it past its rim, the controls are sized to the screen, a slow drag aims finely and a quick swipe turns fast, a drag that starts on the main button aims while it fires, and Settings has a Look slider for touch.
 
-**The real swing** is an experiment, off unless you turn on "Experimental: real swing" in Settings: the blade sweeps and takes a moment to land. In a multiplayer room the setting of whoever made the room decides for everyone, and the lobby then shows "Real swing: on". With it on, the Blade style action steps through fast, medium and strong: N on a keyboard, LT + B on a gamepad, the Style button on a phone (there while the blade is in your hand). With the blade in hand, the blade line on the battle screen shows your style.
+## The sword
+
+There is one sword, the same for everyone, with a blade 1 m long. The game's own words still call it the knife. [How to play](How-to-play#the-sword) says what a cut and a block do.
+
+| To | Do this |
+|---|---|
+| Cut | Left click. Flick the mouse as you click and the sword goes that way; with the mouse still it goes the way of your move keys, or right to left |
+| Cut again | Click again as a cut lands: up to three in a row |
+| Block | Hold the right button. Flick the mouse to turn the blade: to a side against cuts from the sides, up or down against cuts from above and below |
+| Stab | Out of the block: hold forward and click |
+| Hold it in both hands | Hold Shift with the sword out and no rope or body in your hands. A click is then a slower, heavier strike, and forward with the click a long one from above |
+
+On a gamepad: RT cuts, LT blocks, LB is both hands, and the stick turns the blade while you block.
 
 ## The sandbox and the experiments
 
@@ -79,7 +93,6 @@ The title's **Sandbox** opens the sword duel in the Dojo: you against one bot, b
 | Wheel | Pressing the wheel throws one rope where you look and holds it while pressed; the watch then needs a key |
 | Mines | The key of Lay a mine lays one on a tap and sets them all off on a hold of 0.4 seconds (or on a tap with none left) |
 | Brace | Playing alone, in free flight, Grab with nothing to grab brings your other hand to a rifle or both hands to a blade and steadies it |
-| Crouch | You start crouched, in every battle of your own |
 | Upright | Use turns you upright when there is nothing to use |
 | Caps | Talk moves to Caps Lock |
 | First minute | A new player lands alone in a quiet room, is shown three things, and an easy bot match starts |

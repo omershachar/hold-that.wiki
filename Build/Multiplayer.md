@@ -47,9 +47,11 @@ A thrown blade that bites stays in the body, as state `in` in `snap.blades`. Its
 
 ## The guard (protocol 10)
 
-A blade held up is one bit in the soldier's flags word (bit 25), so every mirror can pose it. Nothing else about it crosses: whether a block was a parry, and whose shot came back, arrive as events. `guard` is a blade stopping a shot, a cut or a throw (`keen`: it was in the guard's first moment); `clash` is two cuts meeting; a `shot` stopped by a blade carries `guarded`, and the one sent back carries `back`. The page predicts nothing here: your own guard goes up when the server says so.
+A blade held up is one bit in the soldier's flags word (bit 25), so every mirror can pose it. The side it faces crosses since 47 (below). Whether a block was a parry, and whose shot came back, arrive as events. `guard` is a blade stopping a shot, a cut or a throw (`keen`: it was in the guard's first moment); `clash` is two cuts meeting; a `shot` stopped by a blade carries `guarded`, and the one sent back carries `back`. The page predicts nothing here: your own guard goes up when the server says so.
 
 ## The swing (protocol 11)
+
+Styles and `swing` went with protocols 42 and 45 (below).
 
 The start config carries `swing`, the command `style`. Bits 26-27 of a soldier's flags are its style (0 medium, 1 fast, 2 strong). `snap.arcs` is there only while a blade is in the air, one row a swing, `[soldierId, t0, ax, ay, az, dx, dy, dz, style]`: the tick of the press, the look, the sweep, and the style the swing started with. The mirror rebuilds `soldier.arc` from it (its ticks and angle from `STYLES`), so `bladePose(s, tick)` draws it without stepping.
 
@@ -190,7 +192,23 @@ A snapshot's `ev` may carry `sign` events (`id, side, kind, to, at, star, which`
 
 ## 41: one sword for everyone
 
-Every room swings the Dojo's sword (`STYLES`, `BLADE.reach`). A row of `snap.arcs` ends at `style`: `[id, t0, ax, ay, az, dx, dy, dz, style]`, with no wind-up, lift or neck-aim fields. A `slash` event carries no `hand`; the `sword` event and the command field `sword` are gone. The gravity rooms' shaped swing of protocols 13 and 14 (below and above) went with it.
+Every room swings the same sword. A row of `snap.arcs` ends at `style`: `[id, t0, ax, ay, az, dx, dy, dz, style]`, with no wind-up, lift or neck-aim fields. A `slash` event carries no `hand`; the `sword` event and the command field `sword` are gone. The gravity rooms' shaped swing of protocols 13 and 14 (below and above) went with it.
+
+## 42 to 48: the sword as it is now
+
+A game from before would draw the sword wrong or send what the server no longer reads, so each has its number. The fields are on the [API](API) page.
+
+| Protocol | What changed on the wire |
+|---|---|
+| 42 | One swing, no styles: a row of `snap.arcs` is `[id, t0, ax, ay, az, dx, dy, dz]`, flag bits 26 and 27 are unused, and neither the `slash` event nor the command has a `style` |
+| 43 | The swing winds up: a row of `arcs` is sent from the press, and its `t0` is the tick the blade leaves. The event `strikeWindup` comes at the press, `slash` when the blade leaves, `strikeCancel` when a stagger calls it off |
+| 44 | A shorter blade and a new curve for the swing, which a mirror draws by. A swing in the air turns the swinger the other way (his spin, sent as before) |
+| 45 | One melee weapon: a room's config has no `swing`, every cut is the swing. A command's `push` may carry `body` |
+| 46 | Both hands on the sword: the command's `both`, flag bit 26, a ninth number in a row of `arcs`, `heavy` on `strikeWindup` and `slash`, `heavy` and `perfect` on `cut` |
+| 47 | The side a guard faces: `snap.guards`, a row `[id, right, up]` for each raised guard, and the command's `guardAt`; `held` on the event `guard`. The command's `thrust`. The ninth number of a row of `arcs` is the kind of swing, left out for a plain cut. The roll is gone |
+| 48 | `crouch` in a room's config, which every room now has: Tuck with something under a player lowers him, and a blade meets the drawn body, a sword or a wall. The stab (`guard`, `thrust` and `slash` together), three more kinds in `arcs`, `stab` on `cut`; the event `clang`; `own` on `cut` |
+
+The kinds in `arcs`: 1 a strike with both hands, 2 a stab, 3 the long strike from above, 4 a stab right after a parry, 5 a stab with both hands, 6 that one after a parry (`arcShape` in `src/sim/blade.js`).
 
 ## Drawn where the server will be (no new protocol number)
 

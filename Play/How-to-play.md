@@ -7,15 +7,15 @@
 | ![A machine-gun burst launches a suit and sends it spinning](https://raw.githubusercontent.com/wiki/omershachar/hold-that/media/kick.gif) | ![A frozen body caught and held as a shield](https://raw.githubusercontent.com/wiki/omershachar/hold-that/media/shield.gif) |
 | **Every hit kicks.** A shot pushes the body it lands on; a machine-gun burst launches it and sends it spinning | **Bodies are shields.** Catch a frozen suit at any speed and it stays in your hand until you let go or your arms freeze |
 | ![A disarmed soldier takes a floating gun out of the air](https://raw.githubusercontent.com/wiki/omershachar/hold-that/media/loot.gif) | ![A rope pulls a soldier across the room](https://raw.githubusercontent.com/wiki/omershachar/hold-that/media/ropes.gif) |
-| **Weapons are things.** Freeze a suit's arms and its weapons float free; take them out of the air, or off a frozen body you hold | **Ropes.** One a hand, reeling you in; it holds until you let go, and a fast let-go whips your next cut |
+| **Weapons are things.** Freeze a suit's arms and its weapons float free; take them out of the air, or off a frozen body you hold | **Ropes.** One a hand, reeling you in; it holds until you let go, and a fast let-go sends you at them hard enough for one cut to end it |
 | ![The Steel Cube: painted steel, work lights and stencils](https://raw.githubusercontent.com/wiki/omershachar/hold-that/media/steel.gif) | ![One against one with blades](https://raw.githubusercontent.com/wiki/omershachar/hold-that/media/duel.gif) |
-| **The Steel Cube.** A steel facility: painted panels, work lights, stencils and hazard stripes, and soldiers in kit and team camo | **The duel.** One against one, first to five: raise the blade in time and a shot goes back |
+| **The Steel Cube.** A steel facility: painted panels, work lights, stencils and hazard stripes, and soldiers in kit and team camo | **The duel.** One against one, first to five: raise the sword just in time and whoever cuts at you reels |
 
 | | |
 |---|---|
 | **No gravity, real mass** | Every push, grab, cut, shot and collision trades momentum. Speed is earned kick by kick |
 | **Hands that work** | Grip the steel, swing round a star, hold a frozen body as a shield, loot it |
-| **Rope, blade, guard** | Reel in on a rope, whip out of it into a cut, raise the blade in time and a shot goes back |
+| **Rope, sword, block** | Reel in on a rope, fly out of it into a cut, raise the sword in time and a shot goes back |
 | **Forty against forty** | Or one against one. Bots fill every empty seat, online or off |
 | **Nothing to install** | It runs in a browser, on a phone, as a desktop app, and offline after one visit |
 
@@ -85,7 +85,7 @@ That is in a battle of your own. In a room with friends you only fly, and you ar
 
 **Sandbox**, on the title: the sword duel in the Dojo, you against one bot, blades only.
 
-Things not settled yet are **experiments**, each off until you turn it on in the watch's Experiments app: other ways for the keys and the mouse, Brace, the first minute, and the rooms with gravity. The list is on [Controls](Controls#the-sandbox-and-the-experiments).
+Things not settled yet are **experiments**, each off until you turn it on in the watch's Experiments app: other ways for the keys and the mouse, Brace, the first minute, and the rooms with gravity (the giants are only in the hunt there). The list is on [Controls](Controls#the-sandbox-and-the-experiments).
 
 ## The Board
 
@@ -114,20 +114,33 @@ Every soldier has working arms: they grip the steel, crawl hand over hand, swing
 
 | | |
 |---|---|
-| **Pushing** | One rule covers every push: you leave along your look, the legs pay for the turn first, and what they add fades as you go faster. Speed is built by chains of kicks at good angles and lost at bad ones, and the preview always shows exactly what a push will do. Kick through a landing, or off a body in flight. Knees up (C) is a shield: no push while tucked, press C again to unfold. With frozen legs the hands still let go of any surface, slowly |
+| **Pushing** | One rule covers every push: you leave along your look, the legs pay for the turn first, and what they add fades as you go faster. Speed is built by chains of kicks at good angles and lost at bad ones, and the preview always shows exactly what a push will do. Kick through a landing, or off a body in flight. Knees up (C in the air) is a shield: no push while tucked. With something under you, C crouches: lower, smaller and half as fast. With frozen legs the hands still let go of any surface, slowly |
 | **Grabbing** | A grab closes your hand on one point. Slowly it just stops you; faster you swing round that point; hold on too long and you slam. Swing round a star, hold a frozen body as a shield, clinch a live enemy, or lock your squad into one flying block |
 | **Trim jets** | Correct a flight in the air: a few m/s, refilled by touching anything. Settings turns them off for pure ballistics |
 | **Ropes** | Look at something and hold a rope key, one rope a hand, both if you like. The rope goes to your crosshair and reels you in, faster as it shortens. Ropes can be turned off for a battle, and the crosshair's hint and the ring where a rope would catch in Settings |
-| **The whip** | Let go of a fast rope with a blade on you and your next cut goes through anything. Everyone can see and hear it coming |
-| **The ice blade** | Each suit carries one on its back. Drawing it puts the gun away, and a cut freezes the part it lands on. A swing cuts any rope it passes, and a stray blade catches on a rope and swings with it. Anyone with no blade can pick up a thrown one or take one off a frozen body |
-| **The guard** | Held up, the blade stops shots, cuts and throws from the front. Raise it just as a shot arrives and the shot goes back where you look; just as a cut arrives, and the cutter is staggered. Two cuts that meet shove both duellists apart |
-| **A thrown blade** | It stays in the suit it bites: in the legs it keeps them frozen until that suit is out, and whoever touches the frozen body takes it |
+| **The whip** | Only speed. Let go of a fast rope and fly at them: when the two of you close at 16 m/s or more, a cut freezes the whole suit wherever it lands. The sword is no longer for it, and a block still stops it. Everyone can see and hear you coming |
+| **A thrown sword** | It stays in the suit it bites: in the legs it keeps them frozen until that suit is out, and whoever touches the frozen body takes it |
 | **Free hands** | Put your weapon on its clip and you have both hands. They stop a throw you are facing, and keep the blade if you have none |
 | **Every hit kicks** | A shot pushes whatever it lands on along its line, a frozen suit and a raised guard too; the rifle hardest, and a machine-gun burst launches a suit and spins it |
 | **Frozen suits** | They tumble slowly with the spin they were given. A hand in reach closes on one at any speed and holds it until you let go or your arms freeze, a shield you can fly with. A frozen bot floats in the room 20 s in a team fight (Bodies stay on Modes: 20, 60 or 120 s; in a duel 3, 10 or 20 s) |
 | **Frozen arms** | They take your weapons, not the fight: everything in your hands floats free, the arms thaw 4 s later, empty, and you arm again out of the air (hold Grab), off a frozen body you hold, or at your side's crate by the gate, which gives back what you were issued (F) |
 | **Grenades for everyone** | Grenades on Modes, in a duel or a team fight, gives every suit, bots too, two grenades on top of its arms |
-| **The last freeze** | A battle ends on a replay of its last freeze. The end screen plays it again and saves it as a video file made on your device; nothing is uploaded |
+| **The last freeze** | A battle ends on a replay of its last freeze. The end screen plays it again and saves it as a video file made on your device; nothing is uploaded. In a battle of your own, N shows the last strike in the middle of the fight |
 
+## The sword
+
+Each suit carries one on its back, and drawing it puts the gun away. The blade is 1 m long. The keys are on [Controls](Controls#the-sword).
+
+| | |
+|---|---|
+| **Where a cut lands** | The chest or the head: the whole suit freezes and he is out. The legs: they freeze, and he fights on. The arms: he loses his weapons (with gravity, he is out). A cut that is too slow only shoves |
+| **What stops it** | A body, a block, a wall or a star. Off a wall it rings and you wait half a second for the next cut. A sword held loosely is knocked aside, and its owner cannot cut for a moment |
+| **The stab** | Out of the block, the point goes straight in. It needs no speed and reaches a little farther than a cut. Your block is down until the sword is back |
+| **Both hands** | Slower and heavier: the strike carries you forward and throws the two of you apart. Aimed at the middle of the body, it freezes the whole suit |
+| **The block** | Held up, the sword stops shots, cuts and throws from the front; both hands cover more. It holds only with both hands on it and the blade across the cut. Any other block still stops the blow, but is knocked aside and gone for a second. Whoever was blocked waits half a second to cut again |
+| **A block just in time** | In its first 0.2 seconds a shot goes back where you look, and whoever cuts or stabs reels. A stab straight after a cut stopped like this freezes the whole suit |
+| **Two swords that meet** | The faster one goes on. When they are even, both are pushed apart |
+| **Ropes** | A cut goes through any rope it passes, which frees you from one. A stray sword catches on a rope and swings with it. With no gravity and the sword out, you have one rope at a time |
+| **No sword?** | Pick up a thrown one, or take one off a frozen body |
 
 Keys and pads: [Controls](Controls).
