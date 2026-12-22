@@ -5,7 +5,7 @@ Every key can be rebound in Settings, and the key card (H) shows the current one
 | Action | Keyboard and mouse |
 |---|---|
 | Look · fire | Mouse · left click |
-| Push off where you look (hold to charge); in the air, kick | Space |
+| Push off where you look (hold to charge); in the air, kick; with a body in reach in front of you, kick him | Space |
 | Crawl along a surface; trim in the air | W A S D |
 | Grab: hold on, catch, swing, grip a body | Shift |
 | Tuck your knees (no pushing while tucked) | C |
@@ -75,7 +75,7 @@ The title's **Sandbox** opens the sword duel in the Dojo: you against one bot, b
 |---|---|
 | Shift | Shift grabs and uses: a fresh press with the crate or a machine gun in reach is Use; holding a surface or a body, or with nothing to use, it is Grab |
 | Hands | Free hands are weapon 0: first in the wheel's ring, on 0 and on the stow key; the trigger and the blade button take no weapon out |
-| Ropes | In free hands the left and right mouse buttons throw the left and right rope |
+| Ropes | In free hands the left and right mouse buttons throw the left and right rope; Q and E work as ever |
 | Wheel | Pressing the wheel throws one rope where you look and holds it while pressed; the watch then needs a key |
 | Mines | The key of Lay a mine lays one on a tap and sets them all off on a hold of 0.4 seconds (or on a tap with none left) |
 | Brace | Playing alone, in free flight, Grab with nothing to grab brings your other hand to a rifle or both hands to a blade and steadies it |

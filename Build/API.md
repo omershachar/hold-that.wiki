@@ -29,7 +29,7 @@ The one way anything touches the world, one a tick. A person's keys, an agent's 
 | `autoCatch` | boolean, default true | Catch any surface you arrive at |
 | `trim` | boolean, default true | Let `move` fire the trim jets in the air |
 | `line` | -1, 1, 2 or 0 | The ropes while held: left hand, right hand, both, none |
-| `push` | `{ dir: [x, y, z], power: 0..1, kick? }` or null | **Edge.** Push off, on the tick it is released |
+| `push` | `{ dir: [x, y, z], power: 0..1, kick?, body? }` or null | **Edge.** Push off, on the tick it is released. `body`: with a foot on something, a body in reach in front of you takes the kick and you stay (0.73.3) |
 | `takeover` | boolean | **Edge.** Jump into a squadmate once your suit is out |
 | `order` | `{ which: 0..4 or 'all', kind, star }` or null | **Edge.** Order a squad. `kind` is one of `follow`, `hold`, `gate`, `spread`, `lock`; `star` is an index or -1 |
 | `slash` | boolean | **Edge.** Cut with the blade where you look |
