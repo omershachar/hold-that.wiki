@@ -2,6 +2,10 @@
 
 Hold That is under the [MIT licence](https://github.com/omershachar/hold-that/blob/main/LICENSE). Everything it ships is listed here with the licence that lets it. The texts that must travel with the game are in [`public/licenses/`](https://github.com/omershachar/hold-that/tree/main/public/licenses/), which every build carries (the web page, the Docker image, the desktop app); `test/licences.test.mjs` checks they are the packages' own.
 
+## Made with AI
+
+AI did most of the work on this game, and it touched everything: the code, the graphics, the sounds and music, and the text. It was made with [Claude](https://claude.com/claude-code), by Anthropic, directed by Omer Shachar.
+
 ## Made for the game, MIT like the code
 
 | What | Where it comes from |
