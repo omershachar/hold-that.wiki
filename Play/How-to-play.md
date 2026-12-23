@@ -61,6 +61,8 @@ In a team fight and on the Hull each side is drawn as figures, and you set its s
 | All weapons | Gun, blade, rifle and two grenades, each on its own number key |
 | Mixed | Everyone, you too, is dealt one of the five loadouts above All weapons, a new one each time they come back |
 
+**Fire rate**, on Modes and for a new room: Slow, Normal, Fast or Max, for every gun and everyone in the battle, bots too. At Fast and Max, holding the button keeps the flash gun firing.
+
 ## Out of the fight: the ghost
 
 When you are frozen, press O: you leave your body and fly. On a phone the button is Be a ghost; on a pad, press both sticks together. Nothing else does it, so you are never a ghost by mistake. When you run time back, the feed forgets the lines about what was undone, so it only says what is still true. The watch, when you wear one, stays on your wrist.
