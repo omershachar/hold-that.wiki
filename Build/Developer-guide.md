@@ -128,6 +128,12 @@ npm run build && cd desktop && npm ci && npm start    # run it
 npm run dist                                           # installers for this OS into desktop/release/
 ```
 
+**How the Windows installer looks** is `desktop/installer.nsh` (the dark colours, the first page's picture from edge to edge) and three bitmaps in `desktop/art/`, which `node tools/installer-art.cjs` draws from `desktop/art/kick.png`. The installer is not a DPI-aware program, so one size of each is enough.
+
+### itch.io
+
+`mise run itch` builds what itch.io takes into `dist-itch/` and tries it: `html5` (the page, without its service worker), and `windows` (the game as a plain folder, not an installer: itch updates only those). Its `feed.json` is empty whatever `updates.url` says, because the itch app updates it and two updaters on one folder would fight. A player who downloads a folder by hand gets no updates. The Linux game is not uploaded: from a plain folder Chromium's sandbox cannot start on Ubuntu 23.10 and later, and the game quits at once; the `.deb` sets the sandbox up. `--push` uploads the two with [butler](https://itch.io/docs/butler/), signed in once with `butler login`, from a commit on `origin/main`. On itch the page has no game server behind it: single player, and online only with the address of a server on `https`.
+
 ### Updates
 
 The app updates itself with `electron-updater` from a feed: a plain HTTPS folder holding `latest.yml` (Windows), `latest-linux.yml`, `latest-mac.yml`, the installers they name and the `.blockmap` files. Every release carries those files as assets; copy them all into the folder.
