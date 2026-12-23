@@ -23,6 +23,8 @@ The one way anything touches the world, one a tick. A person's keys, an agent's 
 | `aim` | `[x, y, z]` | Unit look direction, in the world |
 | `move` | `[right, forward]`, each -1..1 | On a surface: crawl hand over hand. In the air: the trim jets |
 | `grab` | boolean | Close the hand on the nearest point. A pilot's fresh press within `MG.reach` (3 m) of a free machine gun's seat takes the gun instead (`canMount`); letting go leaves a gun taken that way. In a room with no gravity, held with working arms it also takes a loose weapon within `LOOSE.reach` (2 m), and on a frozen body you hold it takes that body's weapons, one each `LOOSE.every` (0.5 s) (`loose.js`) |
+| `kick` | 0, 1 or 2 | **Edge.** Kick what is in front of you: 1 with one foot, 2 with both, later and harder (`KICK`). It works on a body, or a wall to bounce off; frozen legs do not kick |
+| `soft` | boolean | With `fire`, a grenade in hand: a short throw (`GRENADE.soft`, 9 m/s) |
 | `fire` | boolean | Fire the weapon in hand. With a grenade in hand it throws one. On a machine gun it fires the gun, and nothing else in the command is done but `use` and a `push`, which leave the gun |
 | `tuck` | boolean | Knees up in front of the chest. They take what lands inside a cone in front of it (`TUCK.cone`); frozen, they stop a shot there (not the M24's). A shot they stop still kicks the body, as every hit does (`SHOT`). A player with something under him crouches instead: the eye 0.4 m lower, a smaller body, half the pace (`CROUCH`) |
 | `charge` | 0..1 | How far the legs are coiled, for everyone else to see |
@@ -33,7 +35,7 @@ The one way anything touches the world, one a tick. A person's keys, an agent's 
 | `takeover` | boolean | **Edge.** Jump into a squadmate once your suit is out |
 | `order` | `{ which: 0..4 or 'all', kind, star }` or null | **Edge.** Order a squad. `kind` is one of `follow`, `hold`, `gate`, `spread`, `lock`; `star` is an index or -1 |
 | `slash` | boolean | **Edge.** Cut with the sword where you look, swept the way `move` says (none: right to left). The Drift's claws rake at once |
-| `both` | boolean | Held: both hands on the sword, when it is out and no rope or body is held. `slash` is then the heavy strike (`HEAVY`), and the guard is wider and can hold |
+| `both` | boolean | Held: both hands on the sword, when it is out and no rope or body is held. With `grab`, pressed with an enemy within `TAKE.reach` (1.6 m) and held 0.2 s with no strike or guard, a player's free hand takes hold of him instead. `slash` is then the heavy strike (`HEAVY`), and the guard is wider and can hold |
 | `thrust` | boolean | With `slash`: struck forward. Out of a raised guard (`guard` in the same command) it is the stab (`STAB`); with both hands and no guard, the long strike from above; else a plain cut |
 | `throw` | boolean | **Edge.** Throw the blade, or the flag you carry |
 | `swap` | boolean | **Edge.** Put the next weapon the loadout carries in your hand: `gun` or `m24`, `blade`, and `grenade` while any are left |
@@ -69,7 +71,7 @@ The one way the world reports back. Every event is `{ type, t, ...fields }`, whe
 | | `out` | `id, by, full` |
 | | `thaw` | `id, part` |
 | Blade | `slash` | `id, hit, ropes, claw, whip, aim`. The sword: sent when the blade leaves, `hit` always -1, with `arc: true, sweep, ticks, angle, chain`, and `heavy` or `stab` when it is one; what it meets is an event of its own. The Drift's claws: `hit` is whom they reached, -1 for nobody |
-| | `strikeWindup`, `strikeCancel` | `id, act`: `swing` or `flag` (a flag carrier's strike). The windup, at the press, also has `T` (seconds until it leaves) and `heavy` or `stab`; the cancel is a strike called off on the way |
+| | `strikeWindup`, `strikeCancel` | `id, act`: `swing`, `flag` (a flag carrier's strike), `kick` or `kick2`. The windup, at the press, also has `T` (seconds until it leaves) and `heavy` or `stab`; the cancel is a strike called off on the way |
 | | `cut` | `id, by, part, froze, claw, whip, at`. The sword's also has `speed` and `angle` (degrees between the blade's motion against the body and its edge; 0 is edge on). `whip`: the two closed at `ARC.strong` (16 m/s) or more, and the whole suit froze. `heavy`: struck with both hands; `stab`: the point; either has `perfect`, true when it froze the whole suit (a heavy strike on the middle of the body, a stab right after a parry). `own`: his own sword, driven back into him |
 | | `glance` | `id, by, speed, angle, at` (the flag's strike has `act` and no `speed` or `angle`). A blow too weak to bite (`TOUCH.bite`): a shove |
 | | `clang` | `by, id, what, p, n, at`: a sword rang off something. `what` is `sword` (`id` holds it: it was knocked aside) or the surface it struck, `wall`, `star` or `gate` (`id` -1); `p` the momentum of the blow, kg m/s; `n` the way it was thrown back |
@@ -80,7 +82,8 @@ The one way the world reports back. Every event is `{ type, t, ...fields }`, whe
 | | `guard` | `id, by, kind, keen, held, at`. A blade held up stopped something: `kind` is `shot`, `cut` or `blade` (a throw); `keen`: in the guard's first moment, so the shot went back or the cutter is staggered; `held` (only when true): both hands, square across it, so the guard stays up |
 | | `clash` | `a, b, at`. Two swings met in the air. `won`: whose blade went on, or -1 when both were spent and the two shoved apart |
 | | `stick` | `b, at, dir`; `giant` when it went into a giant: it stays in it, moving with it and after it dies, and nobody can take it |
-| Grenade | `grenade` | `id, g`: soldier `id` threw grenade `g` |
+| Kick | `kick` | `id, feet, off`: `off` is the body it met, -1 for nobody; with `wall`, `speed` and `dir` when there are any |
+| Grenade | `grenade` | `id, g`: soldier `id` threw grenade `g`; `soft` (only when true): the short throw |
 | | `bounce` | `g, at`: it came back off the room or a star at `GRENADE.thud` (2 m/s) or more into the surface |
 | | `burst` | `g, by, at, r, hit`: it burst, on its fuse or on touching a suit. `by` is the thrower, `r` the reach in metres, `hit` the ids of the suits reached |
 | Range | `targetBack` | `id` (a target suit) or `giant`: it stands again, whole, where it stood (`RANGE.back`, `RANGE.giantBack` s) |
@@ -219,7 +222,7 @@ The server is configured by environment variables only: `server/serve.mjs`, and 
 
 ## 3. The server over a WebSocket
 
-`ws://<host>/ws`, JSON messages, each with a type in `t`. The server steps the world at 60 Hz and sends a snapshot at 20 Hz; a client builds a mirror world from the config it is given and copies snapshots into it. `PROTOCOL` in `src/net/protocol.js` is the version, 48 today, and a client that reads a different one in `welcome` should stop. [Multiplayer](Multiplayer) has the behaviour: lobbies, drops, watching, what is predicted.
+`ws://<host>/ws`, JSON messages, each with a type in `t`. The server steps the world at 60 Hz and sends a snapshot at 20 Hz; a client builds a mirror world from the config it is given and copies snapshots into it. `PROTOCOL` in `src/net/protocol.js` is the version, 49 today, and a client that reads a different one in `welcome` should stop. [Multiplayer](Multiplayer) has the behaviour: lobbies, drops, watching, what is predicted.
 
 To take back a seat after a dropped connection, connect to `/ws?token=<the token from welcome>`. The page does this for 15 s; a lobby seat is held that long (`holdMs`).
 

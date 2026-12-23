@@ -7,7 +7,7 @@ Every key can be rebound in Settings, and the key card (H) shows the current one
 | Look · fire, or cut with the sword out | Mouse · left click |
 | Push off where you look (hold to charge); in the air, kick; with a body in reach in front of you, kick him | Space |
 | Crawl along a surface; trim in the air | W A S D |
-| Grab: hold on, catch, swing, grip a body; with the sword out, both hands on it | Shift |
+| Grab: hold on, catch, swing, grip a body; with the sword out, both hands on it, or your free hand on an enemy close enough to touch | Shift |
 | Crouch, with something under you; in the air, curl up. Hold it, or tap to stay down (hold it where there is gravity). With no gravity there is no push until you let go | C |
 | Online: your connection (ping, snapshots, fps) | Shift+N |
 | Rope, left hand · right hand (hold) | Q · E |
@@ -17,9 +17,11 @@ Every key can be rebound in Settings, and the key card (H) shows the current one
 | Throw a grenade and keep your weapon · throw the sword | G · T |
 | Lay a mine on the surface you touch · set off every mine you laid, wherever you are (a battle with mines) | U · I |
 | Reload: your fullest spare magazine goes in, so with two part-full ones a tap switches between them · press it again at once: the old one is dropped, which is faster · hold: move rounds into your fullest | R |
-| Use: your weapons and rounds back at your crate · take the machine gun in reach, or leave it | F |
+| Use: your weapons and rounds back at your crate · take the machine gun in reach, or leave it. With neither there, it turns you upright | F |
 | The next weapon, the one before | Mouse wheel |
-| Hands: weapon on its clip, both hands free | Y |
+| Hands: weapon away, both hands free. Left and right click are then your left and right rope | Y |
+| Kick: one foot · both feet, later and harder (with the watch off) | Press the mouse wheel · hold it |
+| With a grenade in hand: throw it far · short | Left click · right click |
 | Turn upright, still looking at the same spot · hold and move the mouse to roll (on unless "Turn upright" is off in Settings) | ; (tap) · ; (hold) |
 | Replay: your last strike, or the last one on you (a battle of your own; keyboard only). Space stops it, any other key goes back to the fight | N |
 | Third person: see yourself from behind, and back (also in Settings, Display) | , |
@@ -32,7 +34,7 @@ Every key can be rebound in Settings, and the key card (H) shows the current one
 | Start again on the spot (a battle of your own, never online) | Backspace |
 | How far the map reaches: near, middle, the whole room | J |
 
-**The watch is off until you turn it on**: Settings, Screen, Watch. Off, there is nothing on your arm and the wheel's press does nothing; Tell us is then on the title, on the pause, and on F5 in a battle. Everything below is the watch turned on.
+**The watch is off until you turn it on**: Settings, Screen, Watch. Off, there is nothing on your arm and the wheel's press is the kick; Tell us is then on the title, on the pause, and on F5 in a battle. Everything below is the watch turned on.
 
 **The watch** holds nearly everything, as a round dial of pictures. Tap the mouse wheel: in a battle your arm comes up with the map on it, in a menu the watch stands at your pointer. The wheel turns the light round the ring, a click takes what is lit, the right button goes back, the wheel again puts it away. A level (the volume, the view) is taken hold of with a click, turned with the wheel and let go with a click. Arrange: click an app, carry it round, click to put it down; past the closed eye it is hidden. With your arm down, the map stays on your wrist.
 
@@ -89,11 +91,9 @@ The title's **Sandbox** opens the sword duel in the Dojo: you against one bot, b
 |---|---|
 | Shift | Shift grabs and uses: a fresh press with the crate or a machine gun in reach is Use; holding a surface or a body, or with nothing to use, it is Grab |
 | Hands | Free hands are weapon 0: first in the wheel's ring, on 0 and on the stow key; the trigger and the blade button take no weapon out |
-| Ropes | In free hands the left and right mouse buttons throw the left and right rope; Q and E work as ever |
 | Wheel | Pressing the wheel throws one rope where you look and holds it while pressed; the watch then needs a key |
 | Mines | The key of Lay a mine lays one on a tap and sets them all off on a hold of 0.4 seconds (or on a tap with none left) |
 | Brace | Playing alone, in free flight, Grab with nothing to grab brings your other hand to a rifle or both hands to a blade and steadies it |
-| Upright | Use turns you upright when there is nothing to use |
 | Caps | Talk moves to Caps Lock |
 | First minute | A new player lands alone in a quiet room, is shown three things, and an easy bot match starts |
 | Gravity rooms | The forest, the wilds, the deepwood and the giants' game are offered |
