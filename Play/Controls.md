@@ -20,7 +20,8 @@ Every key can be rebound in Settings, and the key card (H) shows the current one
 | Use: your weapons and rounds back at your crate · take the machine gun in reach, or leave it. With neither there, it turns you upright | F |
 | The next weapon, the one before | Mouse wheel |
 | Hands: weapon away, both hands free. Left and right click are then your left and right rope | Y |
-| Kick: one foot · both feet, later and harder (with the watch off) | Press the mouse wheel · hold it |
+| Kick: one foot · both feet, later and harder | Press the mouse wheel · hold it |
+| The watch, once it is on in Settings: open it · talk to it | F4 · hold it |
 | With a grenade in hand: throw it far · short | Left click · right click |
 | Turn upright, still looking at the same spot · hold and move the mouse to roll (on unless "Turn upright" is off in Settings) | ; (tap) · ; (hold) |
 | Replay: your last strike, or the last one on you (a battle of your own; keyboard only). Space stops it, any other key goes back to the fight | N |
@@ -34,9 +35,9 @@ Every key can be rebound in Settings, and the key card (H) shows the current one
 | Start again on the spot (a battle of your own, never online) | Backspace |
 | How far the map reaches: near, middle, the whole room | J |
 
-**The watch is off until you turn it on**: Settings, Screen, Watch. Off, there is nothing on your arm and the wheel's press is the kick; Tell us is then on the title, on the pause, and on F5 in a battle. Everything below is the watch turned on.
+**The watch is off until you turn it on**: Settings, Screen, Watch. Off, there is nothing on your arm; Tell us is then on the title, on the pause, and on F5 in a battle. Everything below is the watch turned on.
 
-**The watch** holds nearly everything, as a round dial of pictures. Tap the mouse wheel: in a battle your arm comes up with the map on it, in a menu the watch stands at your pointer. The wheel turns the light round the ring, a click takes what is lit, the right button goes back, the wheel again puts it away. A level (the volume, the view) is taken hold of with a click, turned with the wheel and let go with a click. Arrange: click an app, carry it round, click to put it down; past the closed eye it is hidden. With your arm down, the map stays on your wrist.
+**The watch** holds nearly everything, as a round dial of pictures. Tap F4 (in a menu, press the mouse wheel): in a battle your arm comes up with the map on it, in a menu the watch stands at your pointer. The wheel turns the light round the ring, a click takes what is lit, the right button goes back, F4 again puts it away. A level (the volume, the view) is taken hold of with a click, turned with the wheel and let go with a click. Arrange: click an app, carry it round, click to put it down; past the closed eye it is hidden. With your arm down, the map stays on your wrist.
 
 In a battle of your own the watch changes the battle itself:
 
@@ -49,7 +50,7 @@ In a battle of your own the watch changes the battle itself:
 
 **Friends** (two people; over a menu, or in a room online): every open room, its mode as the picture, its host's name and as many little men as are in it. A click joins. Open a room makes one with the mode you last chose. The ring is then the room: Start (the host's), the code for your friends (a click copies it), the two sides (a click changes yours), leave.
 
-**Talk to it**: hold the wheel and say what you want, in your own words ("take the map away", "two hold that star", "let's play capture the flag"). What you say appears as you say it, with the picture of what it will do; let go and it is done. The first time, it offers to turn this on: it fetches the words once and asks for the microphone, which then stays open while the game is in front. It is heard on your own computer and sent nowhere.
+**Talk to it**: hold F4 and say what you want, in your own words ("take the map away", "two hold that star", "let's play capture the flag"). What you say appears as you say it, with the picture of what it will do; let go and it is done. The first time, it offers to turn this on: it fetches the words once and asks for the microphone, which then stays open while the game is in front. It is heard on your own computer and sent nowhere.
 
 **With no button**: turn on Say "watch" in the watch's Sound ring. Then say its name first: "watch, freeze everyone", "watch, more enemies", "watch, map off". Its name alone opens it. Whatever does not begin with its name is let go.
 
@@ -63,7 +64,7 @@ In a battle of your own the watch changes the battle itself:
 
 A key map saved before these keys keeps what you chose; a map key still on Tab moves to its new key, and a grenade still on V swaps with Rush the gate on G.
 
-A gamepad works everywhere, menus included. Phones get touch controls; turn the phone sideways.
+A gamepad works everywhere, menus included. Phones get touch controls; turn the phone sideways. The kick: the Kick button on a phone, the right stick pressed on a gamepad; a tap is one foot, held is both. Lock on me on a gamepad: hold the D-pad's up.
 
 **On a phone, three ways to fight** (Settings, Screen, Controls; `?touch=a` or `?touch=b` tries one for a visit). **Classic** is every button on the screen, and stays until you choose. **Two thumbs** is a stick on the left and one button on the right that is what matters now: Push when you hold a star, Grab when you touch one, Fire when an enemy is in your sights; the three dots open the rest. **Gestures** has no buttons: a drag looks, a tap fires, a still hold coils a push and letting go flies, a double tap on a star ropes it, a swipe up the weapons changes weapon, and two fingers (or the dots in the corner) open the rest. Out of the body, in the lessons and while watching, the screen is Classic. In Two thumbs and Gestures the stick appears under your left thumb and follows it past its rim, the controls are sized to the screen, a slow drag aims finely and a quick swipe turns fast, a drag that starts on the main button aims while it fires, and Settings has a Look slider for touch.
 
