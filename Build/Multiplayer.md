@@ -196,7 +196,7 @@ Every room swings the same sword. A row of `snap.arcs` ends at `style`: `[id, t0
 
 ## 42 to 49: the sword as it is now, and the kick
 
-`fireRate` (how fast the guns fire) was added to a room's config under 49 with no new number: it is left out at Normal, the server fires every shot, and a page that does not know it plays on.
+`fireRate` (how fast the guns fire) was added to a room's config under 49 with no new number: it is left out at Normal, the server fires every shot, and a page that does not know it plays on. The command's `loose` (Auto grab off) the same way: a server that does not know it holds you to a surface as before.
 
 A game from before would draw the sword wrong or send what the server no longer reads, so each has its number. The fields are on the [API](API) page.
 

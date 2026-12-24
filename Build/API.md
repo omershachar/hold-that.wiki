@@ -29,6 +29,7 @@ The one way anything touches the world, one a tick. A person's keys, an agent's 
 | `tuck` | boolean | Knees up in front of the chest. They take what lands inside a cone in front of it (`TUCK.cone`); frozen, they stop a shot there (not the M24's). A shot they stop still kicks the body, as every hit does (`SHOT`). A player with something under him crouches instead: the eye 0.4 m lower, a smaller body, half the pace (`CROUCH`) |
 | `charge` | 0..1 | How far the legs are coiled, for everyone else to see |
 | `autoCatch` | boolean, default true | Catch any surface you arrive at |
+| `loose` | boolean, default false | No surface keeps you unless `grab` is held: not a slow arrival, nor the end of a landing or a crawl. Under gravity it does nothing. The page sends it while Auto grab is off |
 | `trim` | boolean, default true | Let `move` fire the trim jets in the air |
 | `line` | -1, 1, 2 or 0 | The ropes while held: left hand, right hand, both, none |
 | `push` | `{ dir: [x, y, z], power: 0..1, kick?, body? }` or null | **Edge.** Push off, on the tick it is released. `body`: with a foot on something, a body in reach in front of you takes the kick and you stay (0.73.3) |
