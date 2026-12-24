@@ -27,7 +27,7 @@ Over HTTP a session idle for 30 minutes is closed, and its seat with it (a seat 
 |---|---|
 | `push` | Follows one rule, and `observe().now.push_now` is that same calculation, so what it promises is what happens. A charge coils for its time first, on a server in real time too |
 | `hold` | Closes the hand on the nearest point: under 6 m/s it stops you, faster it is a pivot, and `drift` then shows the line you'd leave on if you let go; hold on too long and you slam |
-| `stow` | Frees both hands: a catch up to 30 m/s rather than 18, a faster crawl, quicker re-catches and an 18 m/s push from a hold. With it on, your free hands stop a throw you are facing |
+| `stow` | Frees both hands (they are free the same way with no weapon left): a catch up to 30 m/s rather than 18, a faster crawl, quicker re-catches and an 18 m/s push from a hold. With it on, your free hands stop a throw you are facing |
 | `line` | `left`, `right`, `both`, `off`: which hands hold a rope. A hand newly on fires its rope where you look and holds it until you let go, so `left`, then a turn, then `both` puts a rope on each of two things. On one point two reel faster; on two you are pulled between them |
 | `slash` | Sweeps the sword through an arc, which takes a moment. `kind: 'stab'` drives the point straight in out of the guard (it raises it first), and the guard is down until the sword is back. `both: true` strikes with both hands: slower, heavier, and it carries you forward. The Drift's claws land at once. It cuts any rope the swing passes close to, yours or anyone's, which is the answer to `you.line_on_you`. A stray blade a rope touches catches on it, and the rope swings it into whoever it meets |
 | `throw_blade` | Throws the blade (once; carrying a flag, it throws the flag). A thrown blade stays in the suit it bites: in the legs it keeps them frozen until that suit is out, and it is taken by touching the frozen body |
@@ -51,7 +51,7 @@ Angles are degrees from the crosshair, distances are from the eye.
 | `you.line`, `you.second_line` | The ropes you hold |
 | `drift` | Where letting go lands |
 | `you.line_on_you` | A rope someone has on you. Being hooked or whipped at is also heard |
-| `you.state` | `active`, `legs frozen`, `arms frozen`, `unarmed: use beside your crate gives your weapons back`, `disabled (arms frozen)` (a room with gravity) or `frozen` |
+| `you.state` | `active`, `legs frozen`, `arms frozen`, `disabled (arms frozen)` (a room with gravity) or `frozen` |
 | `you.crate` | Your side's weapons crate, in a room with no gravity and gates: `yaw`, `pitch`, `distance`, and `in_reach` |
 | `you.whip` | Let go fast with a blade, and this counts down 1.5 s of flying at rope speed. The cut is a cut as always: at 16 m/s or more between the two of you it freezes the whole suit, and a guard still stops it |
 | `crosshair.spread_deg` | The gun spreads like a person's does |
