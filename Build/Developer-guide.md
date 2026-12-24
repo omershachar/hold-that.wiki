@@ -238,6 +238,7 @@ A machine with no GPU draws about a frame a second, so the page's clock is faked
 | `freecam([x,y,z], [tx,ty,tz])` | Hold the camera somewhere to look at a body from outside; `freecam(null)` to return |
 | `forceFps(60)` | The frame rate auto quality judges, in the real frame loop; `tools/e2e-render.cjs` uses it, since software rendering can't reach 55 |
 | `tap(fn)` | For tools: `fn(world, 0)` just before every tick of this page's own world and `fn(world, 1)` just after it, before its events are drained; `tap(null)` takes it away |
+| `third()` | The third-person camera as it is now, read-only: `on`, `k` (0 your own eyes, 1 on its arm), `s` (how far out the arm is), `side`, `up` (which shoulder), `tight` (no room), `off` (where it stands from the eye) |
 | `spectate(true)` | Watch a battle of your own with the game's watching camera: your suit gets no command while you do. `spectate(false)` takes the seat back |
 | `follow(id)`, `cycleFollow(1)`, `toggleFree()` | The watching camera's own moves: follow a soldier, the next or the previous one, fly free |
 
@@ -246,6 +247,20 @@ A machine with no GPU draws about a frame a second, so the page's clock is faked
 The title's Sandbox (`enterSandbox()` in `main.js`) opens the scene `duel-swing` (`src/sim/scenes.js`): you against one bot, blades only, in the Dojo, with nothing else on the screen. The watch's Sandbox app has the same first row. The sandbox's own room, its key setups, its strip of switches, its F2, F3 and F4 panels and the hologram were taken out on 2026-12-21.
 
 **Experiments** are everything not settled yet, one list in `src/client/experiments.js`: `grabuse`, `hands`, `ropes`, `wheel`, `mines`, `brace`, `uprightuse`, `capstalk`, `firstMinute`, `gravity`. Each is off until a player turns it on in the watch's Experiments app (one on/off row each, words in `WORDS.exp.names`); what is on is kept in the settings as `SET.exp` and nowhere else. The key and mouse behaviours (`sbxbehave.js`) work in any battle of your own, never online; Brace in single player only; Gravity rooms makes the watch and the title offer the forest, the wilds, the deepwood and the giants' game. Everything else in the game is core: always on, no switch. Adding one: a row in `EXPERIMENTS`, its word in `WORDS.exp.names`, and `expOn(SET, id)` where it acts; `test/experiments.test.mjs` checks the list.
+
+## Third person
+
+`src/client/thirdcam.js` decides everything (no DOM, no renderer; `test/thirdcam.test.mjs` runs it through the real rooms), and `TP` in `main.js` feeds it.
+
+| Part | Rule |
+|---|---|
+| The arm | One arm from the eye to over the right shoulder, one number for how far out it is (`s`). It is swept against the rules' own distance to the nearest surface, so the camera is never inside anything. Tune it in `ARM` and `PACE` |
+| Before a wall | Feelers beside the arm and the place you fly to bring it in early. In fast, out slowly, the same at every frame rate |
+| No room | The other shoulder, or level with it under a ceiling; with none at all, your own eyes until there is room again |
+| The aim | The crosshair stays in the middle. `thirdTurn` turns the aim from the eye to what is under it, so every command (`c.aim`) is already right and the rules know nothing of the view. Walking and hand over hand keep the look |
+| Something in the way | `#blocked`, a small ×, where the shot would really end. Suits against the lens are cut away (`nearfade.js`) |
+
+Look at a change with `node tools/third-film.cjs <url of your own server> <out>`: real keys at true speed, a film and a contact sheet a take, and in `takes.json` the least room round the camera and its largest step in one frame.
 
 ## The test room
 

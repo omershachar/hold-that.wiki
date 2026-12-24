@@ -25,7 +25,7 @@
 | With a grenade in hand: throw it far · short | Left click · right click |
 | Turn upright, still looking at the same spot · hold and move the mouse to roll (on unless "Turn upright" is off in Settings) | ; (tap) · ; (hold) |
 | Replay: your last strike, or the last one on you (a battle of your own; keyboard only). Space stops it, any other key goes back to the fight | N |
-| Third person: see yourself from behind, and back (also in Settings, Display) | , |
+| Third person: see yourself from behind, and back (also in Settings, Display). The crosshair stays in the middle and everything goes to what is under it; a small × shows where your shot would really stop, when something nearer is in its way. With no room behind you, on the machine gun and in the sniper's scope you see through your own eyes | , |
 | Pick a squad (0: all of them) · order it: follow, hold, gate, spread, lock | 5 to 9, 0 · Z X V B L |
 | Frozen: jump into a squadmate | Space |
 | Key card · pause · sound · tactical map | H · Esc · M · ` (shown as ~) |
