@@ -19,7 +19,7 @@
 | Reload: your fullest spare magazine goes in, so with two part-full ones a tap switches between them · press it again at once: the old one is dropped, which is faster · hold: move rounds into your fullest | R |
 | Use: your weapons and rounds back at your crate · take the machine gun in reach, or leave it. With neither there, it turns you upright | F |
 | The next weapon, the one before | Mouse wheel |
-| Hands: weapon away, both hands free. Left and right click are then your left and right rope | Y |
+| Hands: weapon away, both hands free. Left and right click are then your left and right rope, on a phone Fire and Knife, on a controller RT and LT. The same when you have thrown your sword or lost your weapons to frozen arms | Y |
 | Kick: one foot · both feet, later and harder | Press the mouse wheel · hold it |
 | The watch, once it is on in Settings: open it · talk to it | F4 · hold it |
 | With a grenade in hand: throw it far · short | Left click · right click |
