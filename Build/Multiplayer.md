@@ -195,7 +195,7 @@ A snapshot's `ev` may carry `sign` events (`id, side, kind, to, at, star, which`
 
 Every room swings the same sword. A row of `snap.arcs` ends at `style`: `[id, t0, ax, ay, az, dx, dy, dz, style]`, with no wind-up, lift or neck-aim fields. A `slash` event carries no `hand`; the `sword` event and the command field `sword` are gone. The gravity rooms' shaped swing of protocols 13 and 14 (below and above) went with it.
 
-## 42 to 49: the sword as it is now, and the kick
+## 42 to 50: the sword as it is now, the kick, and the handgun
 
 `fireRate` (how fast the guns fire) was added to a room's config under 49 with no new number: it is left out at Normal, the server fires every shot, and a page that does not know it plays on. The command's `loose` (Auto grab off) the same way: a server that does not know it holds you to a surface as before.
 
@@ -211,6 +211,7 @@ A game from before would draw the sword wrong or send what the server no longer 
 | 47 | The side a guard faces: `snap.guards`, a row `[id, right, up]` for each raised guard, and the command's `guardAt`; `held` on the event `guard`. The command's `thrust`. The ninth number of a row of `arcs` is the kind of swing, left out for a plain cut. The roll is gone |
 | 48 | `crouch` in a room's config, which every room now has: Tuck with something under a player lowers him, and a blade meets the drawn body, a sword or a wall. The stab (`guard`, `thrust` and `slash` together), three more kinds in `arcs`, `stab` on `cut`; the event `clang`; `own` on `cut` |
 | 49 | The kick: the command's `kick` (1 one foot, 2 both), `kick` and `kick2` on `strikeWindup`, the event `kick`. `soft` with `fire`: a short throw of a grenade. Grab held on an enemy at arm's length takes him with the sword out too. The page sends every press that is told once (`EDGES`) at once: before, one between two sends was lost |
+| 50 | The handgun: the loadout `sidearm`, last in `ARMS_WIRE` (the others keep their numbers); the weapon `pistol`, the fifth of `SLOTS` (`slot` 5, a kit's bit 16, a loose one's kind 4). In a hand it is the M24's and the grenade's two flag bits together (`1 << 28` and `1 << 29`). Its rounds are a sixth entry of a suit's `am`, with 8 in that entry's bits for no magazine in it; a loose magazine of it is kind 2. Its shots carry `weapon: 'pistol'`, three to a pull. The brace it takes on Grab in free flight is the server's alone: a mirror is not told of it |
 
 The kinds in `arcs`: 1 a strike with both hands, 2 a stab, 3 the long strike from above, 4 a stab right after a parry, 5 a stab with both hands, 6 that one after a parry (`arcShape` in `src/sim/blade.js`).
 

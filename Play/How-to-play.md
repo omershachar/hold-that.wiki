@@ -58,6 +58,7 @@ In a team fight and on the Hull each side is drawn as figures, and you set its s
 | Guns only · Blades only | One of the two |
 | Sniper | A bolt-action rifle and a blade |
 | Grenadier | Gun, blade and two freeze grenades |
+| Handgun and blade | A small machine pistol: a click is a burst of three, fast and wide. Hold Grab in free flight and your other hand steadies it; hold the right button for its sight |
 | All weapons | Gun, blade, rifle and two grenades, each on its own number key |
 | Mixed | Everyone, you too, is dealt one of the five loadouts above All weapons, a new one each time they come back |
 
