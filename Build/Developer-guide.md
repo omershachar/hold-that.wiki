@@ -38,6 +38,7 @@
 | `forestbot.js` | A bot's brain in a room with gravity: it flies on the two ropes, brakes, and fights a pass with the sword; in a hunt it perches above a giant's reach and dives on its nape (`perchOf`). Numbers in `BOT_FOREST` |
 | `grid.js` | A 16 m grid over a room's boxes, built once a world: collision, rays, sweeps, anchors and the bots ask only the cells they touch. Rooms with fewer than 32 boxes skip it. It answers exactly as the full loop does (`test/wilds.test.mjs`) |
 | `wilds.js` | The dev room `wilds`: a 1000 m generated, blocky world from the seed (terrain on a 4 m grid, forest, rivers, the walled town Hollowgate, giants), `WILDS`, `wildsLayout` |
+| `city.js` | The dev room `city`, for a duel only and under Training on the title: streets, towers with ledges and roofs, from the seed (`CITY`, `cityLayout`). `ROPE_IN` in `constants.js` gives it a rope of its own (a softer pull, a tank that does not empty, no hurt from a fall, `find`: a rope into open air finds a wall, first on the side of the hand that sent it), `CLIMB_IN` its climbing pace. Drawn by `src/client/cityroom.js` |
 | `battles.js` | The battles, `MODES` and the star layouts |
 
 | File in `tools/` | What it is |
@@ -246,7 +247,11 @@ A machine with no GPU draws about a frame a second, so the page's clock is faked
 
 The title's Sandbox (`enterSandbox()` in `main.js`) opens the scene `duel-swing` (`src/sim/scenes.js`): you against one bot, blades only, in the Dojo, with nothing else on the screen. The watch's Sandbox app has the same first row. The sandbox's own room, its key setups, its strip of switches, its F2, F3 and F4 panels and the hologram were taken out on 2026-12-21.
 
-**Experiments** are everything not settled yet, one list in `src/client/experiments.js`: `grabuse`, `hands`, `ropes`, `wheel`, `mines`, `brace`, `uprightuse`, `capstalk`, `firstMinute`, `gravity`. Each is off until a player turns it on in the watch's Experiments app (one on/off row each, words in `WORDS.exp.names`); what is on is kept in the settings as `SET.exp` and nowhere else. The key and mouse behaviours (`sbxbehave.js`) work in any battle of your own, never online; Brace in single player only; Gravity rooms makes the watch and the title offer the forest, the wilds, the deepwood and the giants' game. Everything else in the game is core: always on, no switch. Adding one: a row in `EXPERIMENTS`, its word in `WORDS.exp.names`, and `expOn(SET, id)` where it acts; `test/experiments.test.mjs` checks the list.
+**Experiments** are everything not settled yet, one list in `src/client/experiments.js`: `grabuse`, `hands`, `ropes`, `wheel`, `mines`, `brace`, `capstalk`, `firstMinute`, `gravity`. Each is off until a player turns it on in the watch's Experiments app (one on/off row each, words in `WORDS.exp.names`); what is on is kept in the settings as `SET.exp` and nowhere else. The key and mouse behaviours (`sbxbehave.js`) work in any battle of your own, never online; Brace in single player only; Gravity rooms makes the watch and the title offer the forest, the wilds, the deepwood and the giants' game. Everything else in the game is core: always on, no switch. Adding one: a row in `EXPERIMENTS`, its word in `WORDS.exp.names`, and `expOn(SET, id)` where it acts; `test/experiments.test.mjs` checks the list.
+
+## The surface you hold is your floor
+
+`src/client/surfaceview.js` (no DOM, no renderer; `test/surfaceview.test.mjs` runs it against the real rules) turns the view until the wall, ceiling or star you hold is your floor; `SV` holds its numbers. `SET.surface` is `null` until the player chooses: on in the City, off elsewhere. Tuck twice (`goLevel` in `main.js`) levels the view with that surface, or with the room when the setting is off. It replaced Turn upright (`setdown`) and the mouse roll on 2026-12-25; an old key map with `setdown` still loads, without it.
 
 ## Third person
 

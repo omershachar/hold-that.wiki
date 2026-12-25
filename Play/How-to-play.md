@@ -86,7 +86,7 @@ That is in a battle of your own. In a room with friends you only fly, and you ar
 
 ## The sandbox and the experiments
 
-**Sandbox**, on the title: the sword duel in the Dojo, you against one bot, blades only.
+**Sandbox**, on the title: the sword duel in the Dojo, you against one bot, blades only. **City**, under Training: swing between towers on your ropes and climb them, alone.
 
 Things not settled yet are **experiments**, each off until you turn it on in the watch's Experiments app: other ways for the keys and the mouse, Brace, the first minute, and the rooms with gravity (the giants are only in the hunt there). The list is on [Controls](Controls#the-sandbox-and-the-experiments).
 

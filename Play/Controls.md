@@ -17,13 +17,13 @@
 | Throw a grenade and keep your weapon · throw the sword | G · T |
 | Lay a mine on the surface you touch · set off every mine you laid, wherever you are (a battle with mines) | U · I |
 | Reload: your fullest spare magazine goes in, so with two part-full ones a tap switches between them · press it again at once: the old one is dropped, which is faster · hold: move rounds into your fullest | R |
-| Use: your weapons and rounds back at your crate · take the machine gun in reach, or leave it. With neither there, it turns you upright | F |
+| Use: your weapons and rounds back at your crate · take the machine gun in reach, or leave it | F |
 | The next weapon, the one before | Mouse wheel |
 | Hands: weapon away, both hands free. Left and right click are then your left and right rope, on a phone Fire and Knife, on a controller RT and LT. The same when you have thrown your sword or lost your weapons to frozen arms | Y |
 | Kick: one foot · both feet, later and harder | Press the mouse wheel · hold it |
 | The watch, once it is on in Settings: open it · talk to it | F4 · hold it |
 | With a grenade in hand: throw it far · short | Left click · right click |
-| Turn upright, still looking at the same spot · hold and move the mouse to roll (on unless "Turn upright" is off in Settings) | ; (tap) · ; (hold) |
+| Your view level again: with the surface you hold when Feet down is on, else with the room | C twice, quickly |
 | Replay: your last strike, or the last one on you (a battle of your own; keyboard only). Space stops it, any other key goes back to the fight | N |
 | Third person: see yourself from behind, and back (also in Settings, Display). The crosshair stays in the middle and everything goes to what is under it; a small × shows where your shot would really stop, when something nearer is in its way. With no room behind you, on the machine gun and in the sniper's scope you see through your own eyes | , |
 | Pick a squad (0: all of them) · order it: follow, hold, gate, spread, lock | 5 to 9, 0 · Z X V B L |
@@ -95,6 +95,10 @@ On a gamepad: RT cuts, LT blocks, LB is both hands, and the stick turns the blad
 ## The sandbox and the experiments
 
 The title's **Sandbox** opens the sword duel in the Dojo: you against one bot, blades only.
+
+**City**, under Training on the title, is a city to swing through and climb, with nobody in it but you. A rope sent into open air finds a wall, and no fall hurts you there.
+
+**Feet down**, in Settings: the surface you hold is your floor, so on a wall the way up it is the way ahead. On in the City, off in every other room until you choose.
 
 **Experiments** are the things not settled yet. Each is off until you turn it on in the watch's **Experiments** app, one on/off row each, kept with your settings. The key and mouse ones work in any battle of your own, never online.
 
