@@ -179,7 +179,7 @@ The app updates itself with `electron-updater` from a feed: a plain HTTPS folder
 |---|---|
 | The drills; `arenaAcc`/`arenaCd` for arena bots | `TUNE` in `src/sim/constants.js` |
 | The sword, the guard, the flag | `BLADE`, `GUARD` and `FLAG` there too |
-| `TUNE.clashWindow`, `TUNE.cutWindup` | Experiments for #108, off at 0: the clash situations' variants (`src/sandbox/situations.js`) name them |
+| `TUNE.clashWindow` | An experiment for #108, off at 0 |
 | The swing | `ARC` (its time and angle, the speed bands, the chain), `HEAVY` (both hands), `STAB` and `TOUCH` (what a blow must carry to bite, ring or be thrown back) there too |
 | Bots with the swing | `BOT_SWING` in `src/sim/mind/sword.js`: how they time, aim, guard, hold a guard and chain, by level. `soldier.ai.level` (0, 1, 2) is a bot's own; null takes the world's difficulty |
 | The arena modes' scores, team sizes and respawn times | `MODES` in `src/sim/battles.js`; how long a frozen bot stays out, `BOT_RESPAWN` there |
@@ -284,4 +284,4 @@ A round: change the code, `node tools/try.mjs check`, `node tools/try.mjs build 
 
 `node tools/bench-replay.mjs <file>` and `mise run film` read a battle recording: a verdict's file (`clips/try/<n>.json`), or one of bots from `node tools/bench-make.mjs` (the older kind, `src/sandbox/record.js`: a world's config, each pilot's command, edits and tables by tick).
 
-**Tuning numbers** (`src/client/tune.js`, no DOM) are the knobs in cards and what a set of numbers comes to; no panel draws them any more (the F2 panel went on 2026-12-21). The test room's replays (`src/sandbox/replay.js`, `tools/bench-replay.mjs`) and the sandbox op `rule` use them: gravity is the world's own number (`world.gravity`), the others are written into the rules' data tables (`TABLES` in `tune.js`) of that page only. In a room with gravity the game shows a flash and a word by the crosshair for an impact, a rope that missed and a rope that broke (`WORDS.grav` and the `grav*` functions in `words.js`).
+**Tuning numbers.** The sandbox op `rule` writes a number of the rules' data tables (`TABLES` in `src/sim/sandbox.js`), and the test room's replays (`src/sandbox/replay.js`, `tools/bench-replay.mjs`) write the ones a recording carries (`REPLAY_TABLES`); gravity is the world's own number (`world.gravity`). In a room with gravity the game shows a flash and a word by the crosshair for an impact, a rope that missed and a rope that broke (`WORDS.grav` and the `grav*` functions in `words.js`).
